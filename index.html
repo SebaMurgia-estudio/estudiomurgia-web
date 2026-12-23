@@ -16,14 +16,16 @@
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:Montserrat;src:url(montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--azul:#1f3f6b;--gris:#566070;--linea:#d9dee5;--celeste:#3e8fc7;--hielo:#eaf1f7}
+:root{color-scheme:light;--azul:#1f3f6b;--gris:#566070;--linea:#d9dee5;--celeste:#3e8fc7;--hielo:#eaf1f7;--n1:#ff7a00;--n2:#ff9a2e;--tq:#1f8f93;--tq-bg:#eefafa}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;font-size:clamp(16px,9.5px + .55vw,22px)}
 body{margin:0;background:#fff;color:var(--azul);font:400 1rem/1.6 Montserrat,Arial,sans-serif;overflow-x:clip}
 a{color:inherit}
 :focus-visible{outline:3px solid #3e8fc7;outline-offset:3px}
 h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
-h2{font-size:clamp(1.65rem,3vw,2.2rem);font-weight:500;line-height:1.15}
+h2{font-size:clamp(1.65rem,3vw,2.2rem);font-weight:600;line-height:1.15;width:fit-content;padding:0 2.4rem .7rem 0;background:linear-gradient(90deg,var(--n1),var(--n2) 55%,#ff9a2e00) bottom left/100% 3px no-repeat}
+.ico{flex:none;display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:9px;background:var(--tq-bg)}
+.ico svg{width:1.35rem;height:1.35rem;fill:none;stroke:var(--tq);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 header,main>section,footer{padding-inline:max(20px,5vw,(100% - 74rem)/2)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -37,18 +39,20 @@ nav a{text-decoration:none;padding-block:10px}
 nav a:hover,.link:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
 .boton{display:inline-block;background:var(--azul);color:#fff;font-weight:600;text-decoration:none;padding:1rem 1.8rem;border-radius:3px}
 .boton:hover{background:#163054}
-.inicio{display:grid;grid-template-columns:58% 42%;padding:0!important;min-height:clamp(440px,41vw,44rem);border-top:1px solid var(--linea)}
+.inicio{display:grid;grid-template-columns:58% 42%;padding:0!important;min-height:clamp(440px,41vw,44rem)}
+.linea{height:3px;background:linear-gradient(90deg,var(--n1),var(--n2) 55%,#ff9a2e40)}
 .hoja{padding:clamp(48px,5vw,5rem) clamp(28px,5vw,5rem) clamp(48px,5vw,5rem) max(20px,5vw,(100vw - 74rem)/2);align-self:center}
 h1{font-size:clamp(1.75rem,2.95vw,2.75rem);font-weight:600;line-height:1.18;letter-spacing:-.018em;text-wrap:balance}
 .inicio p{margin:1.4rem 0 2.2rem;font-size:1.12rem;color:var(--gris);max-width:30em}
-.puerta{background:var(--azul);border-left:3px solid var(--celeste);position:relative}
-.puerta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:85% 50%}
-@media(max-width:720px){nav{gap:1.2rem;font-size:.95rem}nav a:first-child{display:none}header img{width:150px}.inicio{grid-template-columns:minmax(0,1fr);min-height:0}.puerta{border-left:0;border-top:3px solid var(--celeste);height:300px}}
+.puerta{background:var(--azul);position:relative}
+.puerta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+@media(max-width:720px){nav{gap:1.2rem;font-size:.95rem}nav a:first-child{display:none}header img{width:150px}.inicio{grid-template-columns:minmax(0,1fr);min-height:0}.puerta{height:300px}}
 </style>
 <header>
   <a href="#inicio"><img src="logo.png" width="880" height="216" alt="Murgia, Estudio de Ciencias Económicas"></a>
   <nav><a href="#estudio">El estudio</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav>
 </header>
+<div class="linea"></div>
 <main>
 <section class="inicio" id="inicio">
   <div class="hoja">
@@ -56,14 +60,14 @@ h1{font-size:clamp(1.75rem,2.95vw,2.75rem);font-weight:600;line-height:1.18;lett
     <p>Estudio de ciencias económicas en Luján de Cuyo. Asesoramiento impositivo, contable, laboral y societario.</p>
     <a class="boton" href="https://wa.me/5492615867878">Escribir por WhatsApp</a>
   </div>
-  <div class="puerta"><img src="portada.jpg" width="1280" height="988" alt=""></div>
+  <div class="puerta"><img src="portada-torre.jpg" width="1280" height="984" alt=""></div>
 </section>
 
 <style>
 .estudio{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:3rem clamp(32px,7vw,8rem);padding-block:clamp(60px,7vw,7.5rem)}
 .estudio p{font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.5;font-weight:500;letter-spacing:-.005em;margin-top:1.4rem}
 .estudio h3{font-size:1.05rem;font-weight:500;color:var(--gris);padding-bottom:1rem}
-.estudio li{padding-block:.72rem;border-top:1px solid var(--linea);font-size:1.08rem}
+.estudio li{display:flex;align-items:center;gap:1rem;font-weight:500;padding-block:.75rem;border-top:1px solid var(--linea);font-size:1.08rem}
 .estudio li:last-child{border-bottom:1px solid var(--linea)}
 @media(max-width:720px){.estudio{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -74,7 +78,7 @@ h1{font-size:clamp(1.75rem,2.95vw,2.75rem);font-weight:600;line-height:1.18;lett
   </div>
   <div>
     <h3>Sectores con los que trabajamos</h3>
-    <ul><li>Agro y producción</li><li>Comercio</li><li>Servicios</li><li>Profesionales y oficios</li></ul>
+    <ul><li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h10M12 20V10"/><path d="M12 13C12 9 9 6.5 4.5 6.5 4.500 11 7.500 13 12 13Z"/><path d="M12 10c0-4 2.600-6.500 7.500-6.500C19.500 8 16.500 10 12 10Z"/></svg></span>Agro y producción</li><li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10M3 9l2-5h14l2 5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0Z"/><path d="M10 20v-5h4v5"/></svg></span>Comercio</li><li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12.500h18"/></svg></span>Servicios</li><li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7.500" r="3.500"/><path d="M2.500 20v-1.500A4.500 4.500 0 0 1 7 14h4a4.500 4.500 0 0 1 4.500 4.500V20M16 4.300a3.500 3.500 0 0 1 0 6.400M21.500 20v-1.500a4.500 4.500 0 0 0-3.200-4.300"/></svg></span>Profesionales y oficios</li></ul>
   </div>
 </section>
 
@@ -86,9 +90,9 @@ h1{font-size:clamp(1.75rem,2.95vw,2.75rem);font-weight:600;line-height:1.18;lett
 details{border-top:1px solid #bccada}
 summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:4.6rem;padding:.8rem 1.4rem;font-size:clamp(1.2rem,1.7vw,1.45rem);font-weight:500;line-height:1.25;cursor:pointer;list-style:none;transition:background .2s}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:1.4rem;height:1.4rem;background:linear-gradient(var(--azul),var(--azul)) center/100% 2px no-repeat,linear-gradient(var(--azul),var(--azul)) center/2px 100% no-repeat;transition:transform .2s}
+summary::after{content:"";flex:none;width:1.4rem;height:1.4rem;background:linear-gradient(#d9641c,#d9641c) center/100% 2px no-repeat,linear-gradient(#d9641c,#d9641c) center/2px 100% no-repeat;transition:transform .2s}
 details[open]{background:#fff}
-details[open] summary::after{background:linear-gradient(var(--azul),var(--azul)) center/100% 2px no-repeat}
+details[open] summary::after{background:linear-gradient(#d9641c,#d9641c) center/100% 2px no-repeat}
 summary:hover{background:#fff}
 details div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.8rem 3rem;align-items:end;padding:.2rem 1.4rem 2rem}
 details ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.7rem 2.4rem;color:var(--gris);font-size:1.05rem}
@@ -113,20 +117,20 @@ details div a:hover{background:#163054}
 <style>
 .contacto{display:grid;grid-template-columns:42% 58%;padding:0!important}
 .contacto>div{padding-block:clamp(56px,6vw,6.5rem)}
-.llamada{background:var(--azul);color:#fff;border-right:3px solid var(--celeste);padding-left:max(20px,5vw,(100vw - 74rem)/2);padding-right:5vw}
+.llamada{background:var(--azul);color:#fff;padding-left:max(20px,5vw,(100vw - 74rem)/2);padding-right:5vw}
 .llamada p{margin:1rem 0 2rem;color:#dbe4ef;font-size:1.1rem}
 .llamada .boton{background:#fff;color:var(--azul)}
 .llamada .boton:hover{background:var(--hielo)}
 .contacto dl{padding-inline:clamp(28px,5vw,5rem) max(20px,5vw,(100vw - 74rem)/2);padding-block:clamp(48px,5vw,5.5rem);align-self:center}
-.contacto dl div{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:.3rem 1.5rem;padding-block:1.2rem;border-top:1px solid var(--linea)}
+.contacto dl div{display:grid;align-items:center;grid-template-columns:9.5rem minmax(0,1fr);gap:.3rem 1.5rem;padding-block:1.2rem;border-top:1px solid var(--linea)}
 .contacto dl div:last-child{border-bottom:1px solid var(--linea)}
-.contacto dt{color:var(--gris)}
+.contacto dt{color:var(--gris);display:flex;align-items:center;gap:.9rem}
 .contacto dd{font-size:1.12rem;font-weight:600;overflow-wrap:anywhere}
-.contacto dd a{display:inline-block;padding-block:9px;margin-block:-9px;text-underline-offset:6px;text-decoration-color:var(--celeste);text-decoration-thickness:2px}
+.contacto dd a{display:inline-block;padding-block:9px;margin-block:-9px;text-underline-offset:6px;text-decoration-color:var(--n2);text-decoration-thickness:2px}
 .contacto dd .mapa{margin:.1rem 0 -9px;font-weight:500;font-size:1rem}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;border-top:1px solid var(--linea);padding-block:1.4rem;font-size:.9rem;color:var(--gris)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;border-top:1px solid var(--linea);padding-block:1.4rem;font-size:.9rem;color:var(--gris);align-items:center}
 .wa{display:none}
-@media(max-width:720px){.contacto{grid-template-columns:minmax(0,1fr)}.llamada{border-right:0;border-bottom:3px solid var(--celeste)}.contacto dl div{grid-template-columns:minmax(0,1fr)}
+@media(max-width:720px){.contacto{grid-template-columns:minmax(0,1fr)}.contacto dl div{grid-template-columns:minmax(0,1fr)}
 .wa.ver{display:block;position:fixed;z-index:4;right:16px;bottom:16px;background:var(--azul);color:#fff;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:3px;box-shadow:0 4px 18px #0b1d3666}}
 </style>
 <section class="contacto" id="contacto">
@@ -136,9 +140,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;
     <a class="boton" href="https://wa.me/5492615867878">Escribir por WhatsApp</a>
   </div>
   <dl>
-    <div><dt>Celular</dt><dd><a href="tel:+5492615867878">261 586-7878</a></dd></div>
-    <div><dt>Correo</dt><dd><a href="mailto:impuestos@estudiomurgia.com.ar">impuestos@<wbr>estudiomurgia.com.ar</a></dd></div>
-    <div><dt>Oficina</dt><dd>Evans 38 PB, Luján de Cuyo, Mendoza<br><a class="mapa" href="https://maps.app.goo.gl/Kahz9DFygT56BDWL7">Cómo llegar</a></dd></div>
+    <div><dt><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M11 18.500h2"/></svg></span>Celular</dt><dd><a href="tel:+5492615867878">261 586-7878</a></dd></div>
+    <div><dt><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.500 7 8.500 6 8.500-6"/></svg></span>Correo</dt><dd><a href="mailto:impuestos@estudiomurgia.com.ar">impuestos@<wbr>estudiomurgia.com.ar</a></dd></div>
+    <div><dt><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500s7-6 7-11.500a7 7 0 0 0-14 0c0 5.500 7 11.500 7 11.500Z"/><circle cx="12" cy="10" r="2.500"/></svg></span>Oficina</dt><dd>Evans 38 PB, Luján de Cuyo, Mendoza<br><a class="mapa" href="https://maps.app.goo.gl/Kahz9DFygT56BDWL7">Cómo llegar</a></dd></div>
   </dl>
 </section>
 </main>
