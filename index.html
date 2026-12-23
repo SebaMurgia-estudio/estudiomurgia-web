@@ -3,24 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Estudio Murgia</title>
-<meta name="description" content="Estudio de ciencias económicas en Luján de Cuyo, Mendoza. Impuestos, contabilidad, sueldos y asesoramiento empresarial.">
+<title>Estudio Murgia | Estudio contable en Luján de Cuyo, Mendoza</title>
+<meta name="description" content="Estudio de ciencias económicas en Luján de Cuyo, Mendoza. Asesoramiento impositivo, contable, laboral y societario.">
 <link rel="canonical" href="https://estudiomurgia.com.ar/">
 <meta property="og:title" content="Estudio Murgia">
 <meta property="og:description" content="Estudio de ciencias económicas en Luján de Cuyo, Mendoza.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:url" content="https://estudiomurgia.com.ar/">
+<meta property="og:image" content="https://estudiomurgia.com.ar/compartir.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AccountingService", "name": "Estudio Murgia", "url": "https://estudiomurgia.com.ar/", "logo": "https://estudiomurgia.com.ar/logo.png", "image": "https://estudiomurgia.com.ar/compartir.png", "telephone": "+5492615867878", "email": "impuestos@estudiomurgia.com.ar", "hasMap": "https://maps.app.goo.gl/Kahz9DFygT56BDWL7", "address": {"@type": "PostalAddress", "streetAddress": "Evans 38 PB", "addressLocality": "Luján de Cuyo", "addressRegion": "Mendoza", "postalCode": "5507", "addressCountry": "AR"}}</script>
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:Montserrat;src:url(montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--azul:#1f3f6b;--gris:#566070;--linea:#d9dee5}
+:root{color-scheme:light;--azul:#1f3f6b;--gris:#566070;--linea:#d9dee5;--celeste:#3e8fc7;--hielo:#eaf1f7}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;font-size:clamp(16px,9.5px + .55vw,22px)}
 body{margin:0;background:#fff;color:var(--azul);font:400 1rem/1.6 Montserrat,Arial,sans-serif;overflow-x:clip}
 a{color:inherit}
 :focus-visible{outline:3px solid #3e8fc7;outline-offset:3px}
-h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
 h2{font-size:clamp(1.65rem,3vw,2.2rem);font-weight:500;line-height:1.15}
 header,main>section,footer{padding-inline:max(20px,5vw,(100% - 74rem)/2)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -28,21 +30,20 @@ header,main>section,footer{padding-inline:max(20px,5vw,(100% - 74rem)/2)}
 </head>
 <body>
 <style>
-header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:1.4rem}
-header img{display:block;width:clamp(180px,15rem,340px);height:auto}
-nav{display:flex;gap:2rem;font-weight:500}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:1.2rem}
+header img{display:block;width:clamp(170px,14rem,310px);height:auto}
+nav{display:flex;gap:2.2rem;font-weight:500}
 nav a{text-decoration:none;padding-block:10px}
-nav a:hover{text-decoration:underline;text-underline-offset:6px}
-.inicio{position:relative;overflow:hidden;background:var(--azul);color:#fff;display:flex;align-items:center;min-height:clamp(480px,43vw,46rem);padding-block:clamp(48px,6vw,6rem)}
-.inicio::before{content:"";position:absolute;top:0;bottom:0;right:max(0px,(100% - 84rem)/2);aspect-ratio:1;max-width:58%;background:url(relieve.jpg) center/cover;-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 16%,#000 86%,transparent)}
-.inicio div{position:relative;width:50%}
-h1{font-size:clamp(2.1rem,4vw,3.6rem);font-weight:500;line-height:1.1;text-wrap:balance}
-.inicio p{margin-top:1.5rem;font-size:1.15rem;color:#dbe4ef;max-width:30em}
-.boton{display:inline-block;margin-top:2.1rem;background:#fff;color:var(--azul);text-decoration:none;font-weight:600;padding:.9rem 2rem;border-radius:6px}
-.boton:hover{background:#dbe4ef}
-.wa{display:none}
-@media(max-width:640px){nav a:not(:last-child){display:none}.inicio{display:block;padding-bottom:88vw}.inicio div{width:auto}.inicio::before{top:auto;bottom:0;right:0;width:100%;max-width:none;-webkit-mask:linear-gradient(transparent,#000 14%);mask:linear-gradient(transparent,#000 14%)}
-.wa{display:block;position:fixed;z-index:2;right:16px;bottom:16px;background:#fff;color:var(--azul);font-weight:600;text-decoration:none;padding:12px 22px;border-radius:99px;border:1px solid var(--linea);box-shadow:0 4px 16px #0b1d3659}footer{padding-bottom:84px!important}}
+nav a:hover,.link:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.boton{display:inline-block;background:var(--azul);color:#fff;font-weight:600;text-decoration:none;padding:1rem 1.8rem;border-radius:3px}
+.boton:hover{background:#163054}
+.inicio{display:grid;grid-template-columns:58% 42%;padding:0!important;min-height:clamp(440px,41vw,44rem);border-top:1px solid var(--linea)}
+.hoja{padding:clamp(48px,5vw,5rem) clamp(28px,5vw,5rem) clamp(48px,5vw,5rem) max(20px,5vw,(100vw - 74rem)/2);align-self:center}
+h1{font-size:clamp(1.75rem,2.95vw,2.75rem);font-weight:600;line-height:1.18;letter-spacing:-.018em;text-wrap:balance}
+.inicio p{margin:1.4rem 0 2.2rem;font-size:1.12rem;color:var(--gris);max-width:30em}
+.puerta{background:var(--azul);border-left:3px solid var(--celeste);position:relative}
+.puerta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:85% 50%}
+@media(max-width:720px){nav{gap:1.2rem;font-size:.95rem}nav a:first-child{display:none}header img{width:150px}.inicio{grid-template-columns:minmax(0,1fr);min-height:0}.puerta{border-left:0;border-top:3px solid var(--celeste);height:300px}}
 </style>
 <header>
   <a href="#inicio"><img src="logo.png" width="880" height="216" alt="Murgia, Estudio de Ciencias Económicas"></a>
@@ -50,82 +51,105 @@ h1{font-size:clamp(2.1rem,4vw,3.6rem);font-weight:500;line-height:1.1;text-wrap:
 </header>
 <main>
 <section class="inicio" id="inicio">
-  <div>
-    <h1>Más de 50 años acompañando a empresas y profesionales de Mendoza.</h1>
-    <p>Estudio de ciencias económicas en Luján de Cuyo. Impuestos, contabilidad, sueldos y asesoramiento para empresas.</p>
-    <a class="boton" href="#contacto">Contactar</a>
+  <div class="hoja">
+    <h1>Más de 50 años acompañando a pymes, autónomos y monotributistas de Mendoza.</h1>
+    <p>Estudio de ciencias económicas en Luján de Cuyo. Asesoramiento impositivo, contable, laboral y societario.</p>
+    <a class="boton" href="https://wa.me/5492615867878">Escribir por WhatsApp</a>
   </div>
+  <div class="puerta"><img src="portada.jpg" width="1280" height="988" alt=""></div>
 </section>
 
 <style>
-.estudio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:2.6rem clamp(2.4rem,6vw,6rem);padding-block:clamp(52px,6vw,6rem)}
-.estudio p{margin-top:1.4rem;font-size:1.15rem;color:var(--gris);max-width:34em}
-.estudio h3{font-size:1.2rem;font-weight:600;line-height:1.3;padding-top:.5rem}
-.estudio ul{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem}
-.estudio li{padding-block:.7rem;border-top:1px solid var(--linea)}
-.estudio li:last-child{grid-column:1/-1}
+.estudio{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:3rem clamp(32px,7vw,8rem);padding-block:clamp(60px,7vw,7.5rem)}
+.estudio p{font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.5;font-weight:500;letter-spacing:-.005em;margin-top:1.4rem}
+.estudio h3{font-size:1.05rem;font-weight:500;color:var(--gris);padding-bottom:1rem}
+.estudio li{padding-block:.72rem;border-top:1px solid var(--linea);font-size:1.08rem}
+.estudio li:last-child{border-bottom:1px solid var(--linea)}
+@media(max-width:720px){.estudio{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="estudio" id="estudio">
   <div>
     <h2>El estudio</h2>
-    <p>Trabajamos con empresas, comercios y profesionales. Conocemos la actividad de cada cliente, anticipamos los vencimientos y planificamos los impuestos antes del cierre, para que decida con tiempo y sin sorpresas.</p>
+    <p>Trabajamos con sociedades y con personas, cualquiera sea su actividad. Conocemos el negocio de cada cliente, anticipamos los vencimientos y planificamos los impuestos antes del cierre, para que decida con tiempo y sin sorpresas.</p>
   </div>
   <div>
-    <h3>Rubros que atendemos</h3>
-    <ul><li>Vitivinicultura y agro</li><li>Comercio</li><li>Gastronomía</li><li>Transporte</li><li>Salud</li><li>Seguros</li><li>Servicios profesionales</li></ul>
+    <h3>Sectores con los que trabajamos</h3>
+    <ul><li>Agro y producción</li><li>Comercio</li><li>Servicios</li><li>Profesionales y oficios</li></ul>
   </div>
 </section>
 
 <style>
-.servicios{background:#f3f5f8;padding-block:clamp(52px,6vw,6rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:2rem clamp(2.4rem,6vw,6rem);align-items:start}
-.servicios p{margin-top:1.2rem;color:var(--gris);max-width:28em}
-.servicios p a{color:var(--azul);font-weight:500;text-underline-offset:5px}
-details{border-top:1px solid #c5cedb}
-details:last-child{border-bottom:1px solid #c5cedb}
-summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.05rem;font-size:1.2rem;font-weight:500;line-height:1.3;cursor:pointer;list-style:none}
+.servicios{background:var(--hielo);padding-block:clamp(60px,7vw,7rem)}
+.servicios>p{margin-top:.8rem;color:var(--gris)}
+.servicios>p a{color:var(--azul);font-weight:500;text-underline-offset:5px}
+.tablas{margin-top:2.4rem;border-bottom:1px solid #bccada}
+details{border-top:1px solid #bccada}
+summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:4.6rem;padding:.8rem 1.4rem;font-size:clamp(1.2rem,1.7vw,1.45rem);font-weight:500;line-height:1.25;cursor:pointer;list-style:none;transition:background .2s}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:.6rem;height:.6rem;margin-right:.3rem;border:solid var(--azul);border-width:0 2px 2px 0;transform:translateY(-.15rem) rotate(45deg)}
-details[open] summary::after{transform:translateY(.15rem) rotate(225deg)}
-summary:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
-details ul{list-style:none;margin:0;padding:0 0 1.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.45rem 2rem;color:var(--gris)}
-@media(max-width:760px){.servicios{grid-template-columns:minmax(0,1fr)}}
+summary::after{content:"";flex:none;width:1.4rem;height:1.4rem;background:linear-gradient(var(--azul),var(--azul)) center/100% 2px no-repeat,linear-gradient(var(--azul),var(--azul)) center/2px 100% no-repeat;transition:transform .2s}
+details[open]{background:#fff}
+details[open] summary::after{background:linear-gradient(var(--azul),var(--azul)) center/100% 2px no-repeat}
+summary:hover{background:#fff}
+details div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.8rem 3rem;align-items:end;padding:.2rem 1.4rem 2rem}
+details ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.7rem 2.4rem;color:var(--gris);font-size:1.05rem}
+details div a{background:var(--azul);color:#fff;font-weight:600;text-decoration:none;padding:.85rem 1.4rem;border-radius:3px;justify-self:start}
+details div a:hover{background:#163054}
+@media(max-width:820px){details div{grid-template-columns:minmax(0,1fr)}summary{padding-inline:.6rem;min-height:4rem}details div{padding-inline:.6rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <section class="servicios" id="servicios">
-  <div>
-    <h2>Servicios</h2>
-    <p>Estas son las áreas principales. Elija una para ver el detalle.</p>
-    <p>¿Necesita algo que no figura aquí? <a href="https://wa.me/5492615867878">Consúltenos</a>.</p>
-  </div>
-  <div>
-    <details><summary>Impuestos</summary><ul><li>IVA y Ganancias</li><li>Ingresos Brutos y Convenio Multilateral</li><li>Monotributo y autónomos</li><li>Retenciones y percepciones</li></ul></details>
-    <details><summary>Planificación fiscal</summary><ul><li>Proyección de la carga impositiva</li><li>Comparación de alternativas antes del cierre</li><li>Seguimiento durante el año</li></ul></details>
-    <details><summary>Contabilidad</summary><ul><li>Estados contables</li><li>Certificaciones de ingresos</li><li>Manifestaciones de bienes</li><li>Libros contables</li></ul></details>
-    <details><summary>Sueldos y personal</summary><ul><li>Recibos de haberes y F.931</li><li>Altas, bajas y liquidaciones finales</li><li>Planillas de control horario</li><li>Personal de casas particulares</li></ul></details>
-    <details><summary>Sociedades</summary><ul><li>Constitución de SA, SRL y SAS</li><li>Actas, asambleas y autoridades</li><li>Reformas de estatuto</li><li>Trámites ante DPJ</li></ul></details>
-    <details><summary>Gestiones ante ARCA y ATM</summary><ul><li>Respuesta a requerimientos</li><li>Devolución de saldos a favor</li><li>Certificados de exclusión de retenciones</li><li>Tasa cero de Ingresos Brutos</li></ul></details>
-    <details><summary>Asesoramiento empresarial</summary><ul><li>Elección de la forma jurídica</li><li>Análisis de ingresos y gastos</li><li>Carpetas para bancos y leasing</li></ul></details>
+  <h2>Servicios</h2>
+  <p>Estas son las áreas principales. ¿Necesita algo que no figura aquí? <a href="https://wa.me/5492615867878">Consúltenos</a>.</p>
+  <div class="tablas">
+    <details><summary>Impuestos</summary><div><ul><li>IVA y Ganancias</li><li>Ingresos Brutos y Convenio Multilateral</li><li>Monotributo y autónomos</li><li>Retenciones y percepciones</li></ul><a href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%20impuestos.">Consultar por WhatsApp</a></div></details>
+    <details><summary>Planificación fiscal</summary><div><ul><li>Proyección de la carga impositiva</li><li>Comparación de alternativas antes del cierre</li><li>Seguimiento durante el año</li></ul><a href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%20planificaci%C3%B3n%20fiscal.">Consultar por WhatsApp</a></div></details>
+    <details><summary>Contabilidad</summary><div><ul><li>Estados contables</li><li>Certificaciones de ingresos</li><li>Manifestaciones de bienes</li><li>Análisis de ingresos y gastos</li><li>Libros contables</li></ul><a href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%20contabilidad.">Consultar por WhatsApp</a></div></details>
+    <details><summary>Sueldos y personal</summary><div><ul><li>Recibos de haberes y F.931</li><li>Altas, bajas y liquidaciones finales</li><li>Planillas de control horario</li><li>Personal de casas particulares</li></ul><a href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%20sueldos%20y%20personal.">Consultar por WhatsApp</a></div></details>
+    <details><summary>Sociedades</summary><div><ul><li>Elección de la forma jurídica</li><li>Constitución de SA, SRL y SAS</li><li>Actas, asambleas y autoridades</li><li>Reformas de estatuto</li><li>Trámites ante DPJ</li></ul><a href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%20sociedades.">Consultar por WhatsApp</a></div></details>
+    <details><summary>Gestiones ante ARCA y ATM</summary><div><ul><li>Respuesta a requerimientos</li><li>Devolución de saldos a favor</li><li>Certificados de exclusión de retenciones</li><li>Tasa cero de Ingresos Brutos</li></ul><a href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%20gestiones%20ante%20ARCA%20y%20ATM.">Consultar por WhatsApp</a></div></details>
   </div>
 </section>
 
 <style>
-.contacto{background:var(--azul);color:#fff;padding-block:clamp(52px,6vw,5.5rem)}
-.contacto dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:2rem 3.2rem;margin-top:2.2rem}
-.contacto dt{font-size:.95rem;color:#cfdae8}
-.contacto dd{font-size:1.1rem;font-weight:500;margin-top:.3rem;overflow-wrap:anywhere}
-.contacto dd a{display:inline-block;padding-block:8px;margin-block:-8px;text-underline-offset:5px;text-decoration-thickness:1px}
-.contacto dd a.mapa{margin:.3rem 0 0;font-size:1rem;font-weight:400}
-footer{padding-block:1.6rem;font-size:.9rem;color:var(--gris)}
+.contacto{display:grid;grid-template-columns:42% 58%;padding:0!important}
+.contacto>div{padding-block:clamp(56px,6vw,6.5rem)}
+.llamada{background:var(--azul);color:#fff;border-right:3px solid var(--celeste);padding-left:max(20px,5vw,(100vw - 74rem)/2);padding-right:5vw}
+.llamada p{margin:1rem 0 2rem;color:#dbe4ef;font-size:1.1rem}
+.llamada .boton{background:#fff;color:var(--azul)}
+.llamada .boton:hover{background:var(--hielo)}
+.contacto dl{padding-inline:clamp(28px,5vw,5rem) max(20px,5vw,(100vw - 74rem)/2);padding-block:clamp(48px,5vw,5.5rem);align-self:center}
+.contacto dl div{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:.3rem 1.5rem;padding-block:1.2rem;border-top:1px solid var(--linea)}
+.contacto dl div:last-child{border-bottom:1px solid var(--linea)}
+.contacto dt{color:var(--gris)}
+.contacto dd{font-size:1.12rem;font-weight:600;overflow-wrap:anywhere}
+.contacto dd a{display:inline-block;padding-block:9px;margin-block:-9px;text-underline-offset:6px;text-decoration-color:var(--celeste);text-decoration-thickness:2px}
+.contacto dd .mapa{margin:.1rem 0 -9px;font-weight:500;font-size:1rem}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;border-top:1px solid var(--linea);padding-block:1.4rem;font-size:.9rem;color:var(--gris)}
+.wa{display:none}
+@media(max-width:720px){.contacto{grid-template-columns:minmax(0,1fr)}.llamada{border-right:0;border-bottom:3px solid var(--celeste)}.contacto dl div{grid-template-columns:minmax(0,1fr)}
+.wa.ver{display:block;position:fixed;z-index:4;right:16px;bottom:16px;background:var(--azul);color:#fff;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:3px;box-shadow:0 4px 18px #0b1d3666}}
 </style>
 <section class="contacto" id="contacto">
-  <h2>Contacto</h2>
+  <div class="llamada">
+    <h2>Escríbanos</h2>
+    <p>Cuéntenos qué necesita y lo conversamos.</p>
+    <a class="boton" href="https://wa.me/5492615867878">Escribir por WhatsApp</a>
+  </div>
   <dl>
-    <div><dt>Celular y WhatsApp</dt><dd><a href="https://wa.me/5492615867878">261 586-7878</a></dd></div>
+    <div><dt>Celular</dt><dd><a href="tel:+5492615867878">261 586-7878</a></dd></div>
     <div><dt>Correo</dt><dd><a href="mailto:impuestos@estudiomurgia.com.ar">impuestos@<wbr>estudiomurgia.com.ar</a></dd></div>
-    <div><dt>Oficina</dt><dd>Evans 38 PB, Luján de Cuyo, Mendoza<br><a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Evans+38%2C+Luj%C3%A1n+de+Cuyo%2C+Mendoza">Cómo llegar</a></dd></div>
+    <div><dt>Oficina</dt><dd>Evans 38 PB, Luján de Cuyo, Mendoza<br><a class="mapa" href="https://maps.app.goo.gl/Kahz9DFygT56BDWL7">Cómo llegar</a></dd></div>
   </dl>
 </section>
 </main>
 <a class="wa" href="https://wa.me/5492615867878">WhatsApp</a>
 <footer>Estudio Murgia, Luján de Cuyo, Mendoza</footer>
+<script>
+{
+  const wa=document.querySelector('.wa'),vis=new Set;
+  const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));wa.classList.toggle('ver',!vis.size)});
+  document.querySelectorAll('.inicio .boton,.contacto').forEach(e=>io.observe(e));
+}
+</script>
 </body>
 </html>
