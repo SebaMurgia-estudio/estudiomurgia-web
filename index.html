@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Estudio Murgia | Estudio contable en Luján de Cuyo, Mendoza</title>
-<meta name="description" content="Estudio de ciencias económicas en Luján de Cuyo, Mendoza. Asesoramiento impositivo, contable, laboral y societario.">
+<title>Estudio Murgia | Estudio contable en Mendoza</title>
+<meta name="description" content="Estudio de ciencias económicas de Mendoza. Asesoramiento impositivo, contable, laboral y societario a empresas, autónomos y monotributistas de todo el país.">
 <link rel="canonical" href="https://estudiomurgia.com.ar/">
 <meta property="og:title" content="Estudio Murgia">
-<meta property="og:description" content="Estudio de ciencias económicas en Luján de Cuyo, Mendoza.">
+<meta property="og:description" content="Asesoramiento impositivo, contable, laboral y societario.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:url" content="https://estudiomurgia.com.ar/">
@@ -16,128 +16,188 @@
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:Montserrat;src:url(montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--azul:#1f3f6b;--gris:#5b6472;--linea:#e3e8ef;--celeste:#4a74ab;--hielo:#eef3f9;--n1:#e8500a;--n2:#f97316;--tq:#249ea2;--tq-bg:#eef8f8}
+:root{color-scheme:light;--azul:#1f3f6b;--noche:#0f2240;--azul2:#2a5185;--gris:#566175;--linea:#dfe6ef;--hielo:#eef3f9;--n1:#a87b35;--n2:#c9a063;--n3:#e6c992;--nb:#e6c992;--nh:#f0dab0;--nt:#0f2240;--tq:#3f6699;--tb:#e8eff8;--r:18px;--ease:cubic-bezier(.2,.75,.2,1);--lado:max(20px,5vw,(100vw - 76rem)/2)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;font-size:clamp(16px,9.5px + .55vw,22px)}
-body{margin:0;background:#fff;color:var(--azul);font:400 1rem/1.6 Montserrat,Arial,sans-serif;overflow-x:clip}
-a{color:inherit}
-:focus-visible{outline:3px solid #4a74ab;outline-offset:3px}
-h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
-h2{font-size:clamp(1.65rem,3vw,2.2rem);font-weight:600;line-height:1.15;width:fit-content;padding:0 2.4rem .7rem 0;background:linear-gradient(90deg,var(--n1),var(--n2) 55%,#f9731600) bottom left/100% 3px no-repeat}
-.ico{flex:none;display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:9px;background:var(--tq-bg)}
-.ico svg{width:1.35rem;height:1.35rem;fill:none;stroke:var(--tq);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-header,main>section,footer{padding-inline:max(20px,5vw,(100% - 74rem)/2)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-<style>
-:root{--deg:linear-gradient(120deg,#1f3f6b,#2a5185);--sombra:0 1px 2px #142a4914,0 10px 30px #142a4914;--r:14px}
-section{padding-block:clamp(64px,7vw,7.5rem)}
-.ico{border-radius:11px;width:3rem;height:3rem}.ico svg{width:1.55rem;height:1.55rem}
-.boton{display:inline-block;font-weight:600;text-decoration:none;padding:1rem 1.9rem;border-radius:9px;background:#fff;color:var(--azul);transition:transform .2s,box-shadow .2s}
-.boton:hover{transform:translateY(-2px);box-shadow:0 10px 24px #0b1d3655}
-header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:1.1rem}
-header img{display:block;width:clamp(170px,14rem,310px);height:auto}
-nav{display:flex;gap:2.2rem;font-weight:500}
-nav a{text-decoration:none;padding-block:10px}
-nav a:hover{box-shadow:inset 0 -3px var(--n2)}
-.linea{height:4px;background:linear-gradient(90deg,var(--n1),var(--n2) 50%,#fb923c)}
-.inicio{position:relative;color:#fff;background:linear-gradient(100deg,#142a49f5 0%,#1f3f6be6 42%,#2a518573 75%,#2a518540),url(portada-ancha.jpg) 50% 40%/cover;padding-block:clamp(72px,9vw,10rem) clamp(130px,13vw,14rem)}
-h1{font-size:clamp(2.05rem,3.9vw,3.7rem);font-weight:600;line-height:1.12;letter-spacing:-.02em;max-width:15em;text-wrap:balance}
-.areas{margin-top:1.3rem;font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.4;font-weight:500}
-.inicio .det{margin:1rem 0 2.4rem;font-size:1.08rem;max-width:31em;color:#dce6f2}
-.datos{padding-block:0!important;margin-top:clamp(-6.500rem,-7vw,-70px);position:relative}
-.datos dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border-radius:var(--r);box-shadow:var(--sombra);overflow:hidden;border-top:4px solid var(--n1)}
-.datos dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:clamp(1.3rem,2.2vw,2.2rem) clamp(1.2rem,2.6vw,2.6rem)}
-.datos dl div+div{border-left:1px solid var(--linea)}
-.datos dd{font-size:clamp(2.5rem,4.2vw,4rem);font-weight:700;line-height:1;letter-spacing:-.03em}
-.datos dt{margin-top:.6rem;color:var(--gris);line-height:1.4}
-.servicios>p{margin-top:1rem;color:var(--gris)}
-.tarjetas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-top:2.4rem;align-items:start}
-details{background:#fff;border:1px solid var(--linea);border-radius:var(--r);box-shadow:var(--sombra);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
-details::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(180deg,var(--n1),var(--n2));transform:scaleY(0);transform-origin:top;transition:transform .25s}
-details:hover::before,details[open]::before{transform:none}
-details:hover{transform:translateY(-3px);box-shadow:0 2px 4px #142a4914,0 18px 40px #142a4924}
-summary{display:grid;grid-template-columns:1fr auto;gap:1.3rem 1rem;align-items:start;padding:1.6rem;cursor:pointer;list-style:none;font-size:1.25rem;font-weight:600;line-height:1.25}
+html{scroll-behavior:smooth;scroll-padding-top:5.500rem;font-size:clamp(16px,10px + .5vw,21px)}
+body{margin:0;background:#fff;color:var(--azul);font:400 1rem/1.6 Montserrat,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--n2);outline-offset:4px;border-radius:4px}
+section{padding:clamp(76px,9vw,9.500rem) var(--lado)}
+h2{font-size:clamp(2rem,3.900vw,3.600rem);font-weight:600;line-height:1.08;letter-spacing:-.028em;text-wrap:balance}
+h3{font-weight:600;line-height:1.3}
+.bajada{margin-top:1.200rem;font-size:1.120rem;color:var(--gris);max-width:36em}
+.ico{display:grid;place-items:center;flex:none;width:2.900rem;height:2.900rem;border-radius:12px;background:var(--tb)}
+.ico svg{width:1.450rem;height:1.450rem}
+svg{fill:none;stroke:var(--tq);stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round}
+.boton{display:inline-flex;align-items:center;gap:.8rem;background:var(--nb);color:var(--nt);font-weight:600;padding:1.050rem 1.700rem;border-radius:10px;transition:background .25s}
+.boton svg{width:1.200rem;height:1.200rem;stroke:var(--nt);stroke-width:2.200;transition:transform .3s var(--ease)}
+.boton:hover{background:var(--nh)}.boton:hover svg{transform:translateX(5px)}
+
+.barra{position:fixed;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:1.350rem var(--lado);color:#fff;transition:padding .3s,background .3s,color .3s,box-shadow .3s}
+.barra .logo{position:relative;display:block}
+.barra img{display:block;width:clamp(150px,13rem,280px);height:auto;transition:opacity .3s}
+.barra .c{position:absolute;inset:0;opacity:0}
+.barra nav{display:flex;gap:2.200rem;font-weight:500}
+.barra nav a{padding-block:10px;background:linear-gradient(var(--n2),var(--n2)) 0 calc(100% - 6px)/0 2px no-repeat;transition:background-size .3s var(--ease)}
+.barra nav a:hover{background-size:100% 2px}
+.barra.baja{background:#fff;color:var(--azul);padding-block:.700rem;box-shadow:0 1px 0 var(--linea),0 8px 30px #0f224014}
+.barra.baja .c{opacity:1}.barra.baja .b{opacity:0}
+
+.inicio{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:var(--noche);min-height:min(100svh,62rem);display:grid;align-content:center;padding-block:clamp(7rem,15vh,10rem) clamp(9rem,19vh,12rem)}
+.inicio .torre{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.inicio::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(95deg,#0f2240 0%,#0f2240f2 30%,#1f3f6bb8 58%,#1f3f6b38 100%),linear-gradient(0deg,#0f2240b0,transparent 45%)}
+h1{font-weight:600;letter-spacing:-.035em}
+h1 small{display:block;font-size:clamp(1.050rem,1.550vw,1.400rem);font-weight:500;letter-spacing:0;line-height:1.4;color:var(--n3);margin-bottom:.900rem}
+h1 .as{color:#c9d9ec;font-size:clamp(1.350rem,2.100vw,1.900rem);letter-spacing:-.015em;margin-bottom:.300rem}
+h1 a{display:block;width:fit-content;overflow:clip;overflow-clip-margin:.120em;font-size:clamp(3rem,min(7.200vw,11.200vh),7rem);line-height:1.020}
+h1 a span{display:inline-block;transition:color .25s,transform .5s var(--ease)}
+h1:has(a:hover) a:not(:hover) span{color:#8fa9cb}
+h1 a:hover span{transform:translateX(.120em)}
+.inicio p{margin:1.700rem 0 2rem;font-size:1.080rem;color:#c9d9ec;max-width:33em}
+
+.datos{position:relative;z-index:1;padding-block:0;margin-top:-5.200rem}
+.datos dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border-radius:var(--r);box-shadow:0 24px 70px #0f224026}
+.datos dl div{padding:clamp(1.500rem,2.600vw,2.600rem) clamp(1rem,2.800vw,3rem);display:flex;flex-direction:column-reverse;justify-content:flex-end;position:relative}
+.datos dl div+div::before{content:"";position:absolute;left:0;top:24%;bottom:24%;width:1px;background:var(--linea)}
+.datos dd{font-size:clamp(2.700rem,5.400vw,5rem);font-weight:600;line-height:.950;letter-spacing:-.050em}
+.datos dd i{font-style:normal;color:var(--n1)}
+.datos dt{margin-top:.800rem;color:var(--gris);line-height:1.400;max-width:15em}
+
+.lista{position:relative;margin-top:3.200rem}
+summary{display:flex;align-items:center;gap:1.200rem;cursor:pointer;list-style:none;font-weight:600;transition:color .2s,background .25s}
 summary::-webkit-details-marker{display:none}
-summary span:last-child{grid-row:2;grid-column:1/-1}
-summary::after{content:"";grid-row:1;grid-column:2;width:1.25rem;height:1.25rem;margin-top:.3rem;background:linear-gradient(var(--n1),var(--n1)) center/100% 2px no-repeat,linear-gradient(var(--n1),var(--n1)) center/2px 100% no-repeat}
-details[open] summary::after{background:linear-gradient(var(--n1),var(--n1)) center/100% 2px no-repeat}
-details ul{display:grid;gap:.55rem;margin:0 1.6rem;padding:1.1rem 0 1.6rem;border-top:1px solid var(--linea);color:var(--gris)}
-.sectores{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.4rem}
-.sectores li{display:flex;align-items:center;gap:.6rem;font-weight:500;background:var(--tq-bg);border-radius:99px;padding:.55rem 1.2rem .55rem .95rem}
-.sectores svg{width:1.25rem;height:1.25rem;fill:none;stroke:var(--tq);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.estudio{background:var(--hielo);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,6vw,6.5rem);align-items:center}
-.foto{position:relative;margin:0 0 1.1rem 1.1rem}
-.foto::before{content:"";position:absolute;inset:1.1rem 1.1rem -1.1rem -1.1rem;border-radius:var(--r);background:var(--deg)}
-.foto img{position:relative;display:block;width:100%;height:auto;aspect-ratio:5/5.400;object-fit:cover;object-position:62% 50%;border-radius:var(--r)}
-.estudio .intro{margin-top:1.4rem;font-size:clamp(1.15rem,1.5vw,1.35rem);line-height:1.5;font-weight:500}
-.razones{display:grid;gap:1.6rem;margin-top:2.2rem}
-.razones li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.2rem}
-.razones .ico{background:#fff}
-.razones h3{font-size:1.15rem;font-weight:600;line-height:1.3}.razones p{margin-top:.25rem;color:var(--gris)}
-.revisar{color:#fff;background:radial-gradient(circle at 96% 8%,#ffffff14 0 13rem,transparent 13.050rem),radial-gradient(circle at 80% 118%,#ffffff0f 0 19rem,transparent 19.050rem),var(--deg)}
-.revisar>p{margin-top:1.1rem;color:#dce6f2;font-size:1.08rem}
-.revisar ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.3rem;margin-top:2.6rem}
-.revisar li{background:#ffffff14;border:1px solid #ffffff2e;border-radius:var(--r);padding:1.6rem}
-.revisar .ico{background:#fff}
-.revisar h3{margin-top:1.3rem;font-size:1.15rem;font-weight:600;line-height:1.3}.revisar li p{margin-top:.5rem;color:#dce6f2}
-.caja{display:grid;grid-template-columns:42% 58%;border-radius:var(--r);overflow:hidden;box-shadow:var(--sombra);border:1px solid var(--linea)}
-.llamada{background:var(--deg);color:#fff;padding:clamp(32px,4.500vw,4.500rem)}
-.llamada p{margin:1.1rem 0 2rem;color:#dce6f2;font-size:1.08rem}
-.caja dl{padding:clamp(20px,3.500vw,3.500rem);align-self:center}
-.caja dl div{display:grid;align-items:center;grid-template-columns:10rem minmax(0,1fr);gap:.3rem 1.5rem;padding-block:1.1rem}
-.caja dl div+div{border-top:1px solid var(--linea)}
-.caja dt{color:var(--gris);display:flex;align-items:center;gap:.9rem}
-.caja dd{font-size:1.1rem;font-weight:600;overflow-wrap:anywhere}
-.caja dd a{display:inline-block;padding-block:9px;margin-block:-9px;text-decoration:none}
-.caja dd a:hover{color:#17777b}
-.caja dd .mapa{margin:.1rem 0 -9px;font-weight:500;font-size:1rem;color:#17777b}
-footer{background:#142a49;color:#dce6f2;padding-block:1.5rem;font-size:.92rem}
+.panel{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,var(--azul),var(--azul2));border-radius:var(--r)}
+.panel .marca{position:absolute;right:-2.500rem;bottom:-3rem;width:19rem;height:19rem;stroke:#ffffff1c;stroke-width:.700}
+.panel li{position:relative;padding-left:1.900rem}
+.panel li::before{content:"";position:absolute;left:0;top:.480em;width:.950rem;height:.500rem;border:solid var(--n3);border-width:0 0 2px 2px;transform:rotate(-45deg) scale(.850)}
+@media(min-width:901px){
+.lista{min-height:32rem;display:grid;align-content:space-between;padding-right:calc(56% + 2rem)}
+summary{padding:1.050rem 1.200rem;border-radius:14px;font-size:1.300rem;color:#6a788f}
+summary:hover{color:var(--azul)}
+details[open] summary{color:var(--azul);background:var(--hielo)}
+details:not([open]) .ico{background:var(--hielo)}details:not([open]) .ico svg{stroke:#7d8ca3}
+details[open] .ico{background:#fff}
+.panel{position:absolute;inset:0 0 0 auto;width:56%;padding:clamp(2.200rem,4vw,4rem)}
+.panel h3{font-size:clamp(1.900rem,3vw,2.800rem);letter-spacing:-.020em;line-height:1.1}
+.panel ul{margin-top:2.200rem;display:grid;gap:1.050rem;font-size:1.130rem}
+}
+.sectores{margin-top:3rem;display:flex;flex-wrap:wrap;gap:.9rem 2.400rem;align-items:center;color:var(--gris);font-weight:500}
+.sectores li{display:flex;align-items:center;gap:.650rem}.sectores svg{width:1.400rem;height:1.400rem}
+
+.estudio{background:var(--hielo)}
+.cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.150fr);gap:1.500rem clamp(36px,6vw,7rem);align-items:end}
+.cab p{font-size:clamp(1.150rem,1.600vw,1.450rem);line-height:1.500;font-weight:500}
+.foto{position:relative;isolation:isolate;margin-top:3.400rem;border-radius:var(--r);overflow:hidden;background:var(--azul)}
+.foto img{display:block;width:100%;height:clamp(240px,36vw,34rem);object-fit:cover;object-position:50% 62%;filter:grayscale(1) contrast(1.080)}
+.foto::before{content:"";position:absolute;z-index:1;inset:0;background:#2a5185;mix-blend-mode:color}
+.foto::after{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(0deg,#0f2240a6,#1f3f6b2e 60%)}
+.razones{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border-radius:var(--r);margin:-5rem clamp(0px,4vw,4.500rem) 0;box-shadow:0 24px 70px #0f22401f}
+.razones li{padding:clamp(1.500rem,2.600vw,2.600rem)}
+.razones h3{font-size:1.200rem;margin-top:1.300rem}.razones p{margin-top:.500rem;color:var(--gris)}
+
+.ejercicio{color:#fff;background:radial-gradient(90rem 40rem at 85% 0%,#2a5185,transparent 70%),var(--noche)}
+.ejercicio .bajada{color:#c3d4e9}
+.curva{display:block;width:100%;height:auto;margin-top:2.400rem;overflow:visible}
+.curva .area{fill:url(#ar);stroke:none}
+.curva .l{stroke:url(#li);stroke-width:4}
+.curva .g{stroke:var(--n3);stroke-width:4;stroke-dasharray:1 12}
+.curva .m{stroke:#ffffff2b;stroke-width:1.500}
+.curva .cierre{stroke:#fff;stroke-width:1.500;stroke-dasharray:5 6}
+.curva text{fill:#fff;stroke:none;font:600 15px Montserrat,Arial,sans-serif}
+.curva circle{fill:var(--noche);stroke:var(--n3);stroke-width:4}
+.fases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:1.600rem}
+.fases li{padding-right:clamp(1rem,2.400vw,2.600rem)}
+.cuando{color:var(--n3);font-weight:600}
+.fases h3{margin-top:.350rem;font-size:1.300rem}.fases p{margin-top:.550rem;color:#c3d4e9}
+
+.contacto{display:grid;grid-template-columns:minmax(0,1.050fr) minmax(0,1fr);gap:3rem clamp(40px,7vw,8rem);align-items:center}
+.contacto .boton{margin-top:2.200rem}
+.vias{display:grid;gap:1rem}
+.vias a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1.300rem;align-items:center;padding:1.350rem 1.500rem;border-radius:var(--r);background:var(--hielo);transition:background .25s,box-shadow .25s,transform .3s var(--ease)}
+.vias a:hover{background:#fff;box-shadow:0 18px 50px #0f224024;transform:translateY(-3px)}
+.vias .ico{background:#fff}.vias b{display:block;font-weight:600;font-size:1.130rem;line-height:1.4;overflow-wrap:anywhere}.vias em{font-style:normal;color:var(--gris)}
+.vias>a>svg{width:1.300rem;height:1.300rem;stroke:var(--n1);stroke-width:2.200}
+footer{background:var(--noche);color:#c3d4e9;padding:2.600rem var(--lado);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.400rem 3rem}
+footer img{display:block;width:11.500rem;height:auto}
 .wa{display:none}
-.mov .ap{opacity:0;transform:translateY(18px)}.mov .ap.ok{opacity:1;transform:none;transition:opacity .6s,transform .6s}
-@media(max-width:1000px){.revisar ul{grid-template-columns:repeat(2,minmax(0,1fr))}.tarjetas{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:820px){.estudio,.caja{grid-template-columns:minmax(0,1fr)}.foto img{aspect-ratio:3/2}}
-@media(max-width:720px){nav{gap:1.2rem;font-size:.95rem}nav a:nth-child(2){display:none}header img{width:150px}
-.inicio{background:linear-gradient(170deg,#142a49f0,#1f3f6bd9 55%,#2a518580),url(portada-ancha.jpg) 38% 40%/cover}
-.datos dl div{padding:1.2rem .8rem}.datos dt{font-size:.82rem;line-height:1.3}.datos dd{font-size:2.05rem}
-.tarjetas,.revisar ul{grid-template-columns:minmax(0,1fr);gap:.9rem}
-summary{grid-template-columns:auto 1fr auto;align-items:center;padding:1.05rem 1.1rem;font-size:1.12rem}summary span:last-child{grid-row:1;grid-column:2}summary::after{grid-column:3;margin:0}details ul{margin-inline:1.1rem}
-.revisar li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.2rem 1rem;padding:1.2rem}.revisar .ico{grid-row:1/3}.revisar h3,.revisar li p{margin:0}
-.caja dl div{grid-template-columns:minmax(0,1fr)}
-.wa.ver{display:block;position:fixed;z-index:4;right:16px;bottom:16px;background:var(--azul);color:#fff;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:99px;box-shadow:0 4px 18px #0b1d3666}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+@media(max-width:900px){
+.lista{display:grid;gap:.800rem;margin-top:2.200rem}
+details{border-radius:var(--r);background:var(--hielo);overflow:hidden}
+summary{padding:1.050rem 1.150rem;font-size:1.130rem}summary .ico{background:#fff}
+summary::after{content:"";margin-left:auto;flex:none;width:.650rem;height:.650rem;border:solid var(--n1);border-width:0 2.500px 2.500px 0;transform:translateY(-3px) rotate(45deg);transition:transform .25s}
+details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.panel{border-radius:0;padding:1.500rem 1.250rem 1.700rem}.panel h3{display:none}.panel ul{display:grid;gap:.750rem}
+.cab,.contacto{grid-template-columns:minmax(0,1fr)}
+.curva{display:none}
+.fases{grid-template-columns:minmax(0,1fr);margin-top:2.800rem}
+.fases li{position:relative;padding:0 0 2.200rem 2.300rem}
+.fases li::before{content:"";position:absolute;left:0;top:.300rem;width:1rem;height:1rem;border-radius:50%;border:3px solid var(--n3);background:var(--noche);z-index:1}
+.fases li:not(:last-child)::after{content:"";position:absolute;left:calc(.500rem - 1.500px);top:.500rem;height:100%;width:3px;background:linear-gradient(var(--n1),var(--n3))}
+.fases li:nth-child(3)::after{background:repeating-linear-gradient(var(--n3) 0 4px,transparent 4px 11px)}
+.fases li:last-child{padding-bottom:0}}
+@media(max-width:720px){
+.barra nav{gap:1.100rem;font-size:.920rem}.barra img{width:142px}.barra nav a:nth-child(2),.barra nav a:nth-child(3){display:none}
+.inicio{padding-block:7rem 8rem;min-height:min(92svh,50rem)}
+.inicio::before{background:linear-gradient(180deg,#0f2240e0,#0f2240c7 55%,#0f2240f0)}
+.datos{margin-top:-4.500rem}.datos dl div{padding:1.250rem .850rem}.datos dt{font-size:.830rem;line-height:1.350}.datos dd{font-size:2.450rem}
+.razones{grid-template-columns:minmax(0,1fr);margin:-3rem 12px 0}.razones li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.250rem 1rem;padding:1.300rem 1.200rem}.razones .ico{grid-row:1/3}.razones h3,.razones p{margin:0}
+.vias a{gap:1rem;padding:1.100rem}.vias>a>svg{display:none}.vias a{grid-template-columns:auto minmax(0,1fr)}
+.wa.ver{display:block;position:fixed;z-index:4;right:16px;bottom:16px;background:var(--nb);width:54px;height:54px;border-radius:50%;place-items:center;box-shadow:0 6px 22px #0b1d3666}.wa.ver{display:grid}.wa svg{width:27px;height:27px;stroke:var(--nt)}}
+@media(prefers-reduced-motion:no-preference){
+.inicio .torre{animation:aleja 2.400s var(--ease) both}
+h1 a span{animation:sube .900s var(--ease) calc(.150s + var(--i)*.110s) backwards}
+h1 small,.inicio p,.inicio .boton{animation:entra .900s .600s backwards}h1 small{animation-delay:.050s}
+details[open] .panel ul,details[open] .panel h3{animation:entra .450s var(--ease)}details[open] .marca{animation:marca .700s var(--ease)}
+.mov .l,.mov .g{clip-path:inset(-20px 100% -20px 0)}.mov .area{opacity:0}.mov .curva circle,.mov .cierre,.mov .curva text{opacity:0}
+.mov .fases li{opacity:0;transform:translateY(16px)}
+.mov .ve .l,.mov .ve .g{clip-path:inset(-20px -20px -20px 0);transition:clip-path 1.700s cubic-bezier(.5,0,.3,1)}.mov .ve .g{transition-duration:.700s;transition-delay:1.500s}
+.mov .ve .area{opacity:1;transition:opacity 1s 1s}
+.mov .ve .curva circle{opacity:1;transition:opacity .300s calc(var(--i)*.420s)}.mov .ve .cierre,.mov .ve .curva text{opacity:1;transition:opacity .500s 1.200s}
+.mov .ve .fases li{opacity:1;transform:none;transition:opacity .600s calc(.150s + var(--i)*.350s),transform .700s var(--ease) calc(.150s + var(--i)*.350s)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+@keyframes aleja{from{transform:scale(1.120)}}
+@keyframes sube{from{transform:translateY(115%)}}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+@keyframes marca{from{opacity:0;transform:scale(.900) rotate(-6deg)}}
 </style>
 </head>
 <body>
-<header>
-  <a href="#inicio"><img src="logo.png" width="880" height="216" alt="Murgia, Estudio de Ciencias Económicas"></a>
-  <nav><a href="#servicios">Servicios</a><a href="#estudio">El estudio</a><a href="#contacto">Contacto</a></nav>
+<header class="barra">
+  <a class="logo" href="#inicio"><img class="b" src="logo-blanco.png" width="880" height="216" alt="Murgia, Estudio de Ciencias Económicas"><img class="c" src="logo.png" width="880" height="216" alt=""></a>
+  <nav><a href="#servicios">Servicios</a><a href="#estudio">El estudio</a><a href="#ejercicio">Método</a><a href="#contacto">Contacto</a></nav>
 </header>
-<div class="linea"></div>
 <main>
 <section class="inicio" id="inicio">
-  <h1>Estudio de ciencias económicas en Luján de Cuyo</h1>
-  <p class="areas">Asesoramiento impositivo, contable, laboral y societario.</p>
-  <p class="det">Atendemos a empresas, autónomos y monotributistas, con planificación y seguimiento durante todo el ejercicio.</p>
-  <a class="boton" href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión</a>
+  <img class="torre" src="portada-ancha.jpg" width="1920" height="992" alt="" fetchpriority="high">
+  <h1><small>Estudio de ciencias económicas</small> <small class="as">Asesoramiento</small> <a href="#servicios" data-s="s0" style="--i:0"><span>impositivo</span></a> <a href="#servicios" data-s="s2" style="--i:1"><span>contable</span></a> <a href="#servicios" data-s="s3" style="--i:2"><span>laboral</span></a> <a href="#servicios" data-s="s4" style="--i:3"><span>societario</span></a></h1>
+  <p>Atendemos a empresas, autónomos y monotributistas de todo el país, en forma presencial y remota.</p>
+  <div><a class="boton" href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
 </section>
 <section class="datos" aria-label="Trayectoria">
   <dl>
-    <div><dt>años de ejercicio profesional</dt><dd>+50</dd></div>
-    <div><dt>años de vínculo con clientes</dt><dd>+40</dd></div>
+    <div><dt>años de ejercicio profesional</dt><dd><i>+</i>50</dd></div>
+    <div><dt>años de vínculo con clientes</dt><dd><i>+</i>40</dd></div>
     <div><dt>generaciones asesoradas en una misma familia</dt><dd>3</dd></div>
   </dl>
 </section>
 <section class="servicios" id="servicios">
   <h2>Servicios</h2>
-  <p>Estas son las áreas principales. Si necesita algo que no figura aquí, consúltenos.</p>
-  <div class="tarjetas ap">
-    <details name="servicios"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.500h9l4 4v15H6zM15 2.500v4h4"/><path d="m9.500 17 6-6M9.800 11.300h.01M15.200 16.700h.01"/></svg></span><span>Impuestos</span></summary><ul><li>IVA y Ganancias</li><li>Ingresos Brutos y Convenio Multilateral</li><li>Monotributo y autónomos</li><li>Retenciones y percepciones</li></ul></details>
-    <details name="servicios"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500h17M6 17v-4M11 17V9M16 17v-6"/><path d="m5 8 5-4 4.500 3L20 3"/></svg></span><span>Planificación fiscal</span></summary><ul><li>Proyección de la carga impositiva</li><li>Comparación de alternativas antes del cierre</li><li>Seguimiento durante el año</li></ul></details>
-    <details name="servicios"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.500" width="14" height="19" rx="2"/><path d="M8.500 6.500h7v3h-7zM8.500 13.500h.01M12 13.500h.01M15.500 13.500h.01M8.500 17.500h.01M12 17.500h.01M15.500 17.500h.01"/></svg></span><span>Contabilidad</span></summary><ul><li>Estados contables</li><li>Certificaciones de ingresos</li><li>Manifestaciones de bienes</li><li>Análisis de ingresos y gastos</li><li>Libros contables</li></ul></details>
-    <details name="servicios"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7.500" r="3.500"/><path d="M2.500 20v-1.500A4.500 4.500 0 0 1 7 14h4a4.500 4.500 0 0 1 4.500 4.500V20M16 4.300a3.500 3.500 0 0 1 0 6.400M21.500 20v-1.500a4.500 4.500 0 0 0-3.200-4.300"/></svg></span><span>Sueldos y personal</span></summary><ul><li>Recibos de haberes y F.931</li><li>Altas, bajas y liquidaciones finales</li><li>Planillas de control horario</li><li>Personal de casas particulares</li></ul></details>
-    <details name="servicios"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l9-2.500V21M13 9h7v12M2.500 21h19M7.500 8h2M7.500 12h2M7.500 16h2M16.500 13h.01M16.500 17h.01"/></svg></span><span>Sociedades</span></summary><ul><li>Elección de la forma jurídica</li><li>Constitución de SA, SRL y SAS</li><li>Actas, asambleas y autoridades</li><li>Reformas de estatuto</li><li>Trámites ante DPJ</li></ul></details>
-    <details name="servicios"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500 12 4l9 5.500zM5.500 12.500v5M10 12.500v5M14 12.500v5M18.500 12.500v5M3 20.500h18"/></svg></span><span>Gestiones ante ARCA y ATM</span></summary><ul><li>Respuesta a requerimientos</li><li>Devolución de saldos a favor</li><li>Certificados de exclusión de retenciones</li><li>Tasa cero de Ingresos Brutos</li></ul></details>
+  <p class="bajada">Estas son las áreas principales. Si necesita algo que no figura aquí, consúltenos.</p>
+  <div class="lista">
+    <details name="servicios" id="s0" open><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.500h9l4 4v15H6zM15 2.500v4h4"/><path d="m9.500 17 6-6M9.800 11.300h.01M15.200 16.700h.01"/></svg></span><span>Impuestos</span></summary>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.500h9l4 4v15H6zM15 2.500v4h4"/><path d="m9.500 17 6-6M9.800 11.300h.01M15.200 16.700h.01"/></svg><h3>Impuestos</h3><ul><li>IVA y Ganancias</li><li>Ingresos Brutos y Convenio Multilateral</li><li>Monotributo y autónomos</li><li>Retenciones y percepciones</li></ul></div></details>
+    <details name="servicios" id="s1"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500h17M6 17v-4M11 17V9M16 17v-6"/><path d="m5 8 5-4 4.500 3L20 3"/></svg></span><span>Planificación fiscal</span></summary>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500h17M6 17v-4M11 17V9M16 17v-6"/><path d="m5 8 5-4 4.500 3L20 3"/></svg><h3>Planificación fiscal</h3><ul><li>Proyección de la carga impositiva</li><li>Comparación de alternativas antes del cierre</li><li>Seguimiento durante el año</li></ul></div></details>
+    <details name="servicios" id="s2"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.500" width="14" height="19" rx="2"/><path d="M8.500 6.500h7v3h-7zM8.500 13.500h.01M12 13.500h.01M15.500 13.500h.01M8.500 17.500h.01M12 17.500h.01M15.500 17.500h.01"/></svg></span><span>Contabilidad</span></summary>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.500" width="14" height="19" rx="2"/><path d="M8.500 6.500h7v3h-7zM8.500 13.500h.01M12 13.500h.01M15.500 13.500h.01M8.500 17.500h.01M12 17.500h.01M15.500 17.500h.01"/></svg><h3>Contabilidad</h3><ul><li>Estados contables</li><li>Certificaciones de ingresos</li><li>Manifestaciones de bienes</li><li>Análisis de ingresos y gastos</li><li>Libros contables</li></ul></div></details>
+    <details name="servicios" id="s3"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7.500" r="3.500"/><path d="M2.500 20v-1.500A4.500 4.500 0 0 1 7 14h4a4.500 4.500 0 0 1 4.500 4.500V20M16 4.300a3.500 3.500 0 0 1 0 6.400M21.500 20v-1.500a4.500 4.500 0 0 0-3.200-4.300"/></svg></span><span>Sueldos y personal</span></summary>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7.500" r="3.500"/><path d="M2.500 20v-1.500A4.500 4.500 0 0 1 7 14h4a4.500 4.500 0 0 1 4.500 4.500V20M16 4.300a3.500 3.500 0 0 1 0 6.400M21.500 20v-1.500a4.500 4.500 0 0 0-3.200-4.300"/></svg><h3>Sueldos y personal</h3><ul><li>Recibos de haberes y F.931</li><li>Altas, bajas y liquidaciones finales</li><li>Planillas de control horario</li><li>Personal de casas particulares</li></ul></div></details>
+    <details name="servicios" id="s4"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l9-2.500V21M13 9h7v12M2.500 21h19M7.500 8h2M7.500 12h2M7.500 16h2M16.500 13h.01M16.500 17h.01"/></svg></span><span>Sociedades</span></summary>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l9-2.500V21M13 9h7v12M2.500 21h19M7.500 8h2M7.500 12h2M7.500 16h2M16.500 13h.01M16.500 17h.01"/></svg><h3>Sociedades</h3><ul><li>Elección de la forma jurídica</li><li>Constitución de SA, SRL y SAS</li><li>Actas, asambleas y autoridades</li><li>Reformas de estatuto</li><li>Trámites ante DPJ</li><li>Incorporación de socios y traspaso generacional</li></ul></div></details>
+    <details name="servicios" id="s5"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500 12 4l9 5.500zM5.500 12.500v5M10 12.500v5M14 12.500v5M18.500 12.500v5M3 20.500h18"/></svg></span><span>Gestiones ante ARCA y ATM</span></summary>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500 12 4l9 5.500zM5.500 12.500v5M10 12.500v5M14 12.500v5M18.500 12.500v5M3 20.500h18"/></svg><h3>Gestiones ante ARCA y ATM</h3><ul><li>Respuesta a requerimientos</li><li>Devolución de saldos a favor</li><li>Certificados de exclusión de retenciones</li><li>Tasa cero de Ingresos Brutos</li></ul></div></details>
   </div>
   <ul class="sectores" aria-label="Sectores con los que trabajamos">
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h10M12 20V10"/><path d="M12 13C12 9 9 6.5 4.5 6.5 4.500 11 7.500 13 12 13Z"/><path d="M12 10c0-4 2.600-6.500 7.500-6.500C19.500 8 16.500 10 12 10Z"/></svg>Agro y producción</li>
@@ -147,53 +207,55 @@ summary{grid-template-columns:auto 1fr auto;align-items:center;padding:1.05rem 1
   </ul>
 </section>
 <section class="estudio" id="estudio">
-  <div class="foto ap"><img src="sala.jpg" width="1200" height="960" alt="" loading="lazy"></div>
-  <div>
-    <h2>El estudio</h2>
-    <p class="intro">Asesoramos a empresas y familias empresarias con vínculos de largo plazo, en varios casos a través de sucesivas generaciones.</p>
-    <ul class="razones">
-      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.500v12.500h18V8.500h-9l-2-3H3z"/><path d="M8 14h8"/></svg></span><div><h3>Conocimiento del cliente</h3><p>Los antecedentes impositivos, contables y societarios de cada cliente respaldan cada recomendación.</p></div></li>
-      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2"/><path d="M3.500 10h17M8 2.500V7M16 2.500V7M9 15l2 2 4-4"/></svg></span><div><h3>Planificación anticipada</h3><p>Proyectamos la carga fiscal y evaluamos alternativas antes del cierre del ejercicio.</p></div></li>
-      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.500h16v11.500h-9l-4.500 4V16H4z"/><path d="M8 8.800h8M8 12h5"/></svg></span><div><h3>Atención profesional directa</h3><p>Tratamiento personalizado de cada consulta, con criterio técnico y lenguaje claro.</p></div></li>
-    </ul>
-  </div>
-</section>
-<section class="revisar" id="revisar">
-  <h2>Aspectos que conviene revisar</h2>
-  <p>Una revisión a tiempo permite corregir desvíos y evitar contingencias.</p>
-  <ul class="ap">
-    <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500h17M6 17v-4M11 17V9M16 17V5"/></svg></span><h3>Carga fiscal</h3><p>Proyección de Ganancias y anticipos del ejercicio en curso.</p></li>
-    <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 6.500h14M5 6.500 2.500 13h5zM19 6.500 16.500 13h5z"/></svg></span><h3>Encuadre tributario</h3><p>Categoría de Monotributo o conveniencia del Régimen General.</p></li>
-    <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2.500" y="16" width="6" height="5" rx="1"/><rect x="15.500" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M5.500 16v-4h13v4"/></svg></span><h3>Estructura jurídica</h3><p>Actividad unipersonal o constitución de una sociedad.</p></li>
-    <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.300L20.500 9M20.500 4v5h-5M20 12a8 8 0 0 1-14 5.300L3.500 15M3.500 20v-5h5"/></svg></span><h3>Continuidad de la empresa</h3><p>Incorporación de socios y traspaso generacional.</p></li>
+  <div class="cab"><h2>Relaciones profesionales de largo plazo</h2>
+  <p>Asesoramos a empresas y familias empresarias, en varios casos a través de sucesivas generaciones.</p></div>
+  <div class="foto"><img src="sala.jpg" width="1200" height="960" alt="" loading="lazy"></div>
+  <ul class="razones">
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.500v12.500h18V8.500h-9l-2-3H3z"/><path d="M8 14h8"/></svg></span><h3>Conocimiento del cliente</h3><p>Los antecedentes impositivos, contables y societarios de cada cliente respaldan cada recomendación.</p></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2"/><path d="M3.500 10h17M8 2.500V7M16 2.500V7M9 15l2 2 4-4"/></svg></span><h3>Planificación anticipada</h3><p>Proyectamos la carga fiscal y evaluamos alternativas antes del cierre del ejercicio.</p></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.500h16v11.500h-9l-4.500 4V16H4z"/><path d="M8 8.800h8M8 12h5"/></svg></span><h3>Atención profesional directa</h3><p>Tratamiento personalizado de cada consulta, con criterio técnico y lenguaje claro.</p></li>
   </ul>
 </section>
+<section class="ejercicio" id="ejercicio">
+  <h2>Presentes en todo el ejercicio</h2>
+  <p class="bajada">La planificación fiscal no empieza cuando vence una declaración jurada. Empieza el primer mes.</p>
+  <svg class="curva" viewBox="0 0 1200 220" aria-hidden="true"><defs><linearGradient id="li"><stop stop-color="#c9a063"/><stop offset="1" stop-color="#e6c992"/></linearGradient><linearGradient id="ar" x2="0" y2="1"><stop stop-color="#c9a063" stop-opacity=".34"/><stop offset="1" stop-color="#c9a063" stop-opacity="0"/></linearGradient></defs>
+  <path class="area" d="M12 176C110 176 200 158 312 138S520 116 612 78 780 44 860 34V204H12Z"/><path class="m" d="M12 204H1196"/><path class="m" d="M12.0 204v8"/><path class="m" d="M82.7 204v8"/><path class="m" d="M153.3 204v8"/><path class="m" d="M224.0 204v8"/><path class="m" d="M294.7 204v8"/><path class="m" d="M365.3 204v8"/><path class="m" d="M436.0 204v8"/><path class="m" d="M506.7 204v8"/><path class="m" d="M577.3 204v8"/><path class="m" d="M648.0 204v8"/><path class="m" d="M718.7 204v8"/><path class="m" d="M789.3 204v8"/><path class="m" d="M860.0 204v8"/><path class="cierre" d="M860 -14V204"/><text x="848" y="-4" text-anchor="end">Cierre del ejercicio</text><path class="l" d="M12 176C110 176 200 158 312 138S520 116 612 78 780 44 860 34"/><path class="g" d="M860 34C880 31 896 30 912 30S1100 26 1196 14"/><circle style="--i:0" cx="12" cy="176" r="8"/><circle style="--i:1" cx="312" cy="138" r="8"/><circle style="--i:2" cx="612" cy="78" r="8"/><circle style="--i:3" cx="912" cy="30" r="8"/></svg>
+  <ol class="fases">
+    <li style="--i:0"><span class="cuando">Inicio</span><h3>Diagnóstico y encuadre</h3><p>Régimen tributario, categoría y forma jurídica adecuados a la actividad.</p></li>
+    <li style="--i:1"><span class="cuando">Durante el año</span><h3>Liquidación y seguimiento</h3><p>Impuestos mensuales, sueldos y control de la documentación.</p></li>
+    <li style="--i:2"><span class="cuando">Antes del cierre</span><h3>Proyección y decisiones</h3><p>Estimación de Ganancias y anticipos, con margen para evaluar alternativas.</p></li>
+    <li style="--i:3"><span class="cuando">Después del cierre</span><h3>Balance y declaraciones</h3><p>Estados contables, actas y declaraciones juradas anuales.</p></li>
+  </ol>
+</section>
 <section class="contacto" id="contacto">
-  <div class="caja ap">
-  <div class="llamada">
-    <h2>Reunión inicial</h2>
-    <p>Analizamos su situación, definimos el alcance del servicio y le presentamos una propuesta de honorarios.</p>
-    <a class="boton" href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión</a>
+  <div>
+    <h2>Solicite una reunión inicial</h2>
+    <p class="bajada">Analizamos su situación, definimos el alcance del servicio y le presentamos una propuesta de honorarios.</p>
+    <a class="boton" href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
   </div>
-  <dl>
-    <div><dt><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M11 18.500h2"/></svg></span>Celular</dt><dd><a href="tel:+5492615867878">261 586-7878</a></dd></div>
-    <div><dt><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.500 7 8.500 6 8.500-6"/></svg></span>Correo</dt><dd><a href="mailto:impuestos@estudiomurgia.com.ar">impuestos@<wbr>estudiomurgia.com.ar</a></dd></div>
-    <div><dt><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500s7-6 7-11.500a7 7 0 0 0-14 0c0 5.500 7 11.500 7 11.500Z"/><circle cx="12" cy="10" r="2.500"/></svg></span>Oficina</dt><dd>Evans 38 PB, Luján de Cuyo, Mendoza<br><a class="mapa" href="https://maps.app.goo.gl/Kahz9DFygT56BDWL7">Cómo llegar</a></dd></div>
-  </dl>
+  <div class="vias">
+    <a href="tel:+5492615867878"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M11 18.500h2"/></svg></span><span><em>Celular</em><b>261 586-7878</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    <a href="mailto:impuestos@estudiomurgia.com.ar"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.500 7 8.500 6 8.500-6"/></svg></span><span><em>Correo</em><b>impuestos@<wbr>estudiomurgia.com.ar</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    <a href="https://maps.app.goo.gl/Kahz9DFygT56BDWL7"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500s7-6 7-11.500a7 7 0 0 0-14 0c0 5.500 7 11.500 7 11.500Z"/><circle cx="12" cy="10" r="2.500"/></svg></span><span><em>Oficina</em><b>Evans 38 PB, Luján de Cuyo, Mendoza</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
   </div>
 </section>
 </main>
-<a class="wa" href="https://wa.me/5492615867878">WhatsApp</a>
-<footer>Estudio Murgia, Luján de Cuyo, Mendoza</footer>
+<a class="wa" href="https://wa.me/5492615867878" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500 5 16.200A8.500 8.500 0 1 1 8.200 19.200z"/><path d="M8.500 11.800h.01M12 11.800h.01M15.500 11.800h.01"/></svg></a>
+<footer><img src="logo-blanco.png" width="880" height="216" alt="" loading="lazy"><span>© 2026 Estudio Murgia</span></footer>
 <script>
 {
-  const wa=document.querySelector('.wa'),vis=new Set;
+  const $=q=>document.querySelector(q),$$=q=>document.querySelectorAll(q),ancho=matchMedia('(min-width:901px)');
+  const barra=$('.barra'),alto=()=>barra.classList.toggle('baja',scrollY>40);alto();addEventListener('scroll',alto,{passive:true});
+  const wa=$('.wa'),vis=new Set;
   const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));wa.classList.toggle('ver',!vis.size)});
-  document.querySelectorAll('.inicio .boton,.contacto').forEach(e=>io.observe(e));
+  $$('.inicio .boton,.contacto').forEach(e=>io.observe(e));
+  $$('.lista details').forEach(d=>d.querySelector('summary').addEventListener('click',e=>{if(ancho.matches&&d.open)e.preventDefault()}));
+  const ajusta=()=>{if(ancho.matches&&!$('.lista details[open]'))$('#s0').open=true;if(!ancho.matches)$('#s0').open=false};ajusta();ancho.addEventListener('change',ajusta);
+  $$('h1 a').forEach(a=>a.addEventListener('click',()=>$('#'+a.dataset.s).open=true));
   if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
     document.documentElement.classList.add('mov');
-    const ap=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('ok');ap.unobserve(e.target)}}),{threshold:.08});
-    document.querySelectorAll('.ap').forEach(e=>ap.observe(e));
+    const ej=$('.ejercicio'),o=new IntersectionObserver(es=>{if(es[0].isIntersecting){ej.classList.add('ve');o.disconnect()}},{rootMargin:'0px 0px -35% 0px'});o.observe(ej);
   }
 }
 </script>
