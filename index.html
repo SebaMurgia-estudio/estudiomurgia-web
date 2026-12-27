@@ -111,7 +111,7 @@ details[open] .ico{background:#fff}
 .fases h3{margin-top:.350rem;font-size:1.300rem}.fases p{margin-top:.550rem;color:#c3d4e9}
 
 .contacto{display:grid;grid-template-columns:minmax(0,1.050fr) minmax(0,1fr);gap:3rem clamp(40px,7vw,8rem);align-items:center}
-.contacto .boton{margin-top:2.200rem}
+.contacto .acciones{margin-top:2.200rem}
 .vias{display:grid;gap:1rem}
 .vias a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1.300rem;align-items:center;padding:1.350rem 1.500rem;border-radius:var(--r);background:var(--hielo);transition:background .25s,box-shadow .25s,transform .3s var(--ease)}
 .vias a:hover{background:#fff;box-shadow:0 18px 50px #0f224024;transform:translateY(-3px)}
@@ -147,7 +147,7 @@ details[open] summary::after{transform:translateY(2px) rotate(225deg)}
 @media(prefers-reduced-motion:no-preference){
 .inicio .torre{animation:aleja 2.400s var(--ease) both}
 h1 a span{animation:sube .900s var(--ease) calc(.150s + var(--i)*.110s) backwards}
-h1 small,.inicio p,.inicio .boton{animation:entra .900s .600s backwards}h1 small{animation-delay:.050s}
+h1 small,.inicio p,.inicio .acciones{animation:entra .900s .600s backwards}h1 small{animation-delay:.050s}
 details[open] .panel ul,details[open] .panel h3{animation:entra .450s var(--ease)}details[open] .marca{animation:marca .700s var(--ease)}
 .mov .l,.mov .g{clip-path:inset(-20px 100% -20px 0)}.mov .area{opacity:0}.mov .curva circle,.mov .cierre,.mov .curva text{opacity:0}
 .mov .fases li{opacity:0;transform:translateY(16px)}
@@ -161,6 +161,39 @@ details[open] .panel ul,details[open] .panel h3{animation:entra .450s var(--ease
 @keyframes sube{from{transform:translateY(115%)}}
 @keyframes entra{from{opacity:0;transform:translateY(14px)}}
 @keyframes marca{from{opacity:0;transform:scale(.900) rotate(-6deg)}}
+.acciones{display:flex;flex-wrap:wrap;gap:.900rem 1rem;align-items:center}
+.otro{display:inline-flex;font-weight:600;padding:1.050rem 1.500rem;border-radius:10px;box-shadow:inset 0 0 0 1.500px #1f3f6b59;transition:background .25s,box-shadow .25s}
+.otro:hover{background:var(--hielo);box-shadow:inset 0 0 0 1.500px var(--azul)}
+.inicio .otro{box-shadow:inset 0 0 0 1.500px #ffffff73}.inicio .otro:hover{background:#ffffff1f;box-shadow:inset 0 0 0 1.500px #fff}
+html:has(dialog[open]){overflow:hidden}
+.ppto{width:min(47rem,calc(100vw - 32px));max-height:min(92dvh,54rem);padding:0;border:0;border-radius:var(--r);color:var(--azul);background:#fff;box-shadow:0 40px 120px #0b1d3680;overflow:hidden}
+.ppto[open]{display:flex}
+.ppto::backdrop{background:#0f2240bf}
+.ppto form{display:flex;flex-direction:column;width:100%;min-height:0}
+.ppto .tapa{display:flex;justify-content:space-between;gap:1rem;align-items:start;padding:1.700rem 2rem 1.200rem;border-bottom:1px solid var(--linea)}
+.ppto h2{font-size:1.750rem;line-height:1.150}
+.ppto .x{flex:none;display:grid;place-items:center;width:44px;height:44px;margin:-6px -10px 0 0;border:0;border-radius:50%;background:none;cursor:pointer}.ppto .x:hover{background:var(--hielo)}.x svg{width:22px;height:22px;stroke:var(--azul)}
+.ppto .cuerpo{overflow-y:auto;overscroll-behavior:contain;padding:1.500rem 2rem 1.700rem;display:grid;gap:1.700rem}
+.ppto fieldset{margin:0;padding:0;border:0}.ppto legend,.ppto .rot{display:block;padding:0;margin-bottom:.850rem;font-weight:600;font-size:1.080rem}.ppto small{font-size:.920rem;font-weight:400;color:var(--gris)}
+.chips{display:flex;flex-wrap:wrap;gap:.600rem}
+.chips label{position:relative;cursor:pointer}.chips input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:44px;padding:.500rem 1.050rem;border-radius:99px;font-size:.970rem;line-height:1.300;font-weight:500;box-shadow:inset 0 0 0 1.500px #c8d3e1;transition:background .15s,color .15s,box-shadow .15s}
+.chips label:hover span{box-shadow:inset 0 0 0 1.500px var(--azul)}
+.chips :checked+span{background:var(--azul);color:#fff;box-shadow:none}
+.chips :focus-visible+span{outline:3px solid var(--n2);outline-offset:2px}
+.mensual{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem;padding:1.150rem 1.250rem;border-radius:14px;background:var(--hielo);box-shadow:inset 0 0 0 1.500px #c8d3e1;cursor:pointer;transition:box-shadow .15s}
+.mensual:hover{box-shadow:inset 0 0 0 1.500px var(--azul)}.mensual:has(:checked){box-shadow:inset 0 0 0 2px var(--azul)}.mensual:has(:focus-visible){outline:3px solid var(--n2);outline-offset:2px}
+.mensual input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.mensual .caja{display:grid;place-items:center;width:26px;height:26px;border-radius:7px;background:#fff;box-shadow:inset 0 0 0 1.500px #8fa1ba}.mensual .caja svg{width:18px;height:18px;stroke:#fff;stroke-width:3;opacity:0}
+.mensual :checked+.caja{background:var(--azul);box-shadow:none}.mensual :checked+.caja svg{opacity:1}
+.mensual b{display:block;font-weight:600;font-size:1.120rem;line-height:1.350}.mensual em{display:block;margin-top:.250rem;font-style:normal;line-height:1.450;color:var(--gris)}.mensual i{display:block;margin-top:.450rem;font-style:normal;font-weight:600;font-size:.950rem;color:#8a6224}
+.ppto .sub{margin:1.250rem 0 .750rem;font-weight:500;color:var(--gris)}
+.ppto textarea{display:block;width:100%;min-height:5.200rem;padding:.850rem 1rem;border:1.500px solid #c8d3e1;border-radius:12px;font:inherit;color:inherit;resize:vertical}.ppto textarea::placeholder{color:#6a788f}
+.ppto .pie{display:flex;flex-wrap:wrap;gap:.800rem 1.400rem;align-items:center;padding:1.150rem 2rem;border-top:1px solid var(--linea);background:var(--hielo)}
+.ppto .pie p{flex:1 1 15rem;font-size:.920rem;line-height:1.450;color:var(--gris)}.ppto .pie p.falta{color:#a3270f;font-weight:600}
+@media(max-width:720px){.acciones{align-items:stretch}.inicio .acciones{flex-direction:column;align-items:flex-start}.inicio .acciones a,.contacto .acciones a{width:100%;justify-content:center}.contacto .acciones{flex-direction:column}
+.ppto{width:100vw;max-width:100vw;max-height:94dvh;margin:auto 0 0;border-radius:22px 22px 0 0}.ppto .tapa{padding:1.300rem 20px 1rem}.ppto .cuerpo{padding:1.300rem 20px}.ppto .pie{padding:1rem 20px calc(1rem + env(safe-area-inset-bottom))}.ppto .pie p{flex-basis:100%}.ppto .pie .boton{width:100%;justify-content:center}.ppto h2{font-size:1.450rem}.ppto textarea{font-size:16px}}
+@media(prefers-reduced-motion:no-preference){.ppto[open]{animation:entra .350s var(--ease)}}
 </style>
 </head>
 <body>
@@ -173,7 +206,7 @@ details[open] .panel ul,details[open] .panel h3{animation:entra .450s var(--ease
   <img class="torre" src="portada-ancha.jpg" width="1920" height="992" alt="" fetchpriority="high">
   <h1><small>Estudio de ciencias económicas</small> <small class="as">Asesoramiento</small> <a href="#servicios" data-s="s0" style="--i:0"><span>impositivo</span></a> <a href="#servicios" data-s="s2" style="--i:1"><span>contable</span></a> <a href="#servicios" data-s="s3" style="--i:2"><span>laboral</span></a> <a href="#servicios" data-s="s4" style="--i:3"><span>societario</span></a></h1>
   <p>Atendemos a empresas, autónomos y monotributistas de todo el país, en forma presencial y remota.</p>
-  <div><a class="boton" href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
+  <div><div class="acciones"><a class="boton" data-ppto href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20un%20presupuesto.">Solicitar presupuesto<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a class="otro" href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión</a></div></div>
 </section>
 <section class="datos" aria-label="Trayectoria">
   <dl>
@@ -186,17 +219,17 @@ details[open] .panel ul,details[open] .panel h3{animation:entra .450s var(--ease
   <p class="bajada">Estas son las áreas principales. Si necesita algo que no figura aquí, consúltenos.</p>
   <div class="lista">
     <details name="servicios" id="s0" open><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.500h9l4 4v15H6zM15 2.500v4h4"/><path d="m9.500 17 6-6M9.800 11.300h.01M15.200 16.700h.01"/></svg></span><span>Impuestos</span></summary>
-      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.500h9l4 4v15H6zM15 2.500v4h4"/><path d="m9.500 17 6-6M9.800 11.300h.01M15.200 16.700h.01"/></svg><h3>Impuestos</h3><ul><li>IVA y Ganancias</li><li>Ingresos Brutos y Convenio Multilateral</li><li>Monotributo y autónomos</li><li>Retenciones y percepciones</li></ul></div></details>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.500h9l4 4v15H6zM15 2.500v4h4"/><path d="m9.500 17 6-6M9.800 11.300h.01M15.200 16.700h.01"/></svg><h3>Impuestos</h3><ul><li>IVA, Ganancias y Bienes Personales</li><li>Ingresos Brutos y Convenio Multilateral</li><li>Monotributo y autónomos</li><li>Retenciones y percepciones</li></ul></div></details>
     <details name="servicios" id="s1"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500h17M6 17v-4M11 17V9M16 17v-6"/><path d="m5 8 5-4 4.500 3L20 3"/></svg></span><span>Planificación fiscal</span></summary>
       <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500h17M6 17v-4M11 17V9M16 17v-6"/><path d="m5 8 5-4 4.500 3L20 3"/></svg><h3>Planificación fiscal</h3><ul><li>Proyección de la carga impositiva</li><li>Comparación de alternativas antes del cierre</li><li>Seguimiento durante el año</li></ul></div></details>
     <details name="servicios" id="s2"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.500" width="14" height="19" rx="2"/><path d="M8.500 6.500h7v3h-7zM8.500 13.500h.01M12 13.500h.01M15.500 13.500h.01M8.500 17.500h.01M12 17.500h.01M15.500 17.500h.01"/></svg></span><span>Contabilidad</span></summary>
-      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.500" width="14" height="19" rx="2"/><path d="M8.500 6.500h7v3h-7zM8.500 13.500h.01M12 13.500h.01M15.500 13.500h.01M8.500 17.500h.01M12 17.500h.01M15.500 17.500h.01"/></svg><h3>Contabilidad</h3><ul><li>Estados contables</li><li>Certificaciones de ingresos</li><li>Manifestaciones de bienes</li><li>Análisis de ingresos y gastos</li><li>Libros contables</li></ul></div></details>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.500" width="14" height="19" rx="2"/><path d="M8.500 6.500h7v3h-7zM8.500 13.500h.01M12 13.500h.01M15.500 13.500h.01M8.500 17.500h.01M12 17.500h.01M15.500 17.500h.01"/></svg><h3>Contabilidad</h3><ul><li>Estados contables</li><li>Certificaciones de ingresos y de origen de fondos</li><li>Manifestaciones de bienes</li><li>Análisis de ingresos y gastos</li><li>Libros contables</li></ul></div></details>
     <details name="servicios" id="s3"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7.500" r="3.500"/><path d="M2.500 20v-1.500A4.500 4.500 0 0 1 7 14h4a4.500 4.500 0 0 1 4.500 4.500V20M16 4.300a3.500 3.500 0 0 1 0 6.400M21.500 20v-1.500a4.500 4.500 0 0 0-3.200-4.300"/></svg></span><span>Sueldos y personal</span></summary>
       <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7.500" r="3.500"/><path d="M2.500 20v-1.500A4.500 4.500 0 0 1 7 14h4a4.500 4.500 0 0 1 4.500 4.500V20M16 4.300a3.500 3.500 0 0 1 0 6.400M21.500 20v-1.500a4.500 4.500 0 0 0-3.200-4.300"/></svg><h3>Sueldos y personal</h3><ul><li>Recibos de haberes y F.931</li><li>Altas, bajas y liquidaciones finales</li><li>Planillas de control horario</li><li>Personal de casas particulares</li></ul></div></details>
     <details name="servicios" id="s4"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l9-2.500V21M13 9h7v12M2.500 21h19M7.500 8h2M7.500 12h2M7.500 16h2M16.500 13h.01M16.500 17h.01"/></svg></span><span>Sociedades</span></summary>
       <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l9-2.500V21M13 9h7v12M2.500 21h19M7.500 8h2M7.500 12h2M7.500 16h2M16.500 13h.01M16.500 17h.01"/></svg><h3>Sociedades</h3><ul><li>Elección de la forma jurídica</li><li>Constitución de SA, SRL y SAS</li><li>Actas, asambleas y autoridades</li><li>Reformas de estatuto</li><li>Trámites ante DPJ</li><li>Incorporación de socios y traspaso generacional</li></ul></div></details>
     <details name="servicios" id="s5"><summary><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500 12 4l9 5.500zM5.500 12.500v5M10 12.500v5M14 12.500v5M18.500 12.500v5M3 20.500h18"/></svg></span><span>Gestiones ante ARCA y ATM</span></summary>
-      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500 12 4l9 5.500zM5.500 12.500v5M10 12.500v5M14 12.500v5M18.500 12.500v5M3 20.500h18"/></svg><h3>Gestiones ante ARCA y ATM</h3><ul><li>Respuesta a requerimientos</li><li>Devolución de saldos a favor</li><li>Certificados de exclusión de retenciones</li><li>Tasa cero de Ingresos Brutos</li></ul></div></details>
+      <div class="panel"><svg class="marca" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500 12 4l9 5.500zM5.500 12.500v5M10 12.500v5M14 12.500v5M18.500 12.500v5M3 20.500h18"/></svg><h3>Gestiones ante ARCA y ATM</h3><ul><li>Respuesta a requerimientos</li><li>Devolución de saldos a favor</li><li>Recupero de IVA y percepciones</li><li>Planes de pago</li><li>Certificados de exclusión de retenciones</li><li>Tasa cero de Ingresos Brutos</li></ul></div></details>
   </div>
   <ul class="sectores" aria-label="Sectores con los que trabajamos">
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h10M12 20V10"/><path d="M12 13C12 9 9 6.5 4.5 6.5 4.500 11 7.500 13 12 13Z"/><path d="M12 10c0-4 2.600-6.500 7.500-6.500C19.500 8 16.500 10 12 10Z"/></svg>Agro y producción</li>
@@ -229,9 +262,9 @@ details[open] .panel ul,details[open] .panel h3{animation:entra .450s var(--ease
 </section>
 <section class="contacto" id="contacto">
   <div>
-    <h2>Solicite una reunión inicial</h2>
-    <p class="bajada">Analizamos su situación, definimos el alcance del servicio y le presentamos una propuesta de honorarios.</p>
-    <a class="boton" href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    <h2>Solicite su presupuesto</h2>
+    <p class="bajada">Indique qué servicio necesita y le presentamos una propuesta de honorarios. Si prefiere analizarlo antes, coordinamos una reunión.</p>
+    <div class="acciones"><a class="boton" data-ppto href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20un%20presupuesto.">Solicitar presupuesto<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a class="otro" href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión</a></div>
   </div>
   <div class="vias">
     <a href="tel:+5492615867878"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M11 18.500h2"/></svg></span><span><em>Celular</em><b>261 586-7878</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
@@ -242,6 +275,18 @@ details[open] .panel ul,details[open] .panel h3{animation:entra .450s var(--ease
 </main>
 <a class="wa" href="https://wa.me/5492615867878" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500 5 16.200A8.500 8.500 0 1 1 8.200 19.200z"/><path d="M8.500 11.800h.01M12 11.800h.01M15.500 11.800h.01"/></svg></a>
 <footer><img src="logo-blanco.png" width="880" height="216" alt="" loading="lazy"><span>© 2026 Estudio Murgia</span></footer>
+<dialog class="ppto" aria-labelledby="pt"><form>
+  <div class="tapa"><h2 id="pt">Solicitar presupuesto</h2><button class="x" type="button" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <div class="cuerpo">
+    <fieldset><legend>¿Qué necesita? <small>Puede elegir más de uno</small></legend>
+      <label class="mensual"><input type="checkbox" name="mensual" value="1"><span class="caja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><span><b>Honorario mensual</b><em>Para responsables inscriptos. Incluye IVA, Ingresos Brutos, Ganancias y planificación fiscal.</em><i>A consultar en una reunión</i></span></label>
+      <p class="sub">Servicios puntuales</p>
+      <div class="chips"><label><input type="checkbox" name="servicio" value="Monotributo: control y recategorización"><span>Monotributo: control y recategorización</span></label><label><input type="checkbox" name="servicio" value="Ganancias y Bienes Personales"><span>Ganancias y Bienes Personales</span></label><label><input type="checkbox" name="servicio" value="Sueldos y personal"><span>Sueldos y personal</span></label><label><input type="checkbox" name="servicio" value="Personal de casas particulares"><span>Personal de casas particulares</span></label><label><input type="checkbox" name="servicio" value="Certificación de ingresos o de origen de fondos"><span>Certificación de ingresos o de origen de fondos</span></label><label><input type="checkbox" name="servicio" value="Manifestación de bienes"><span>Manifestación de bienes</span></label><label><input type="checkbox" name="servicio" value="Balances"><span>Balances</span></label><label><input type="checkbox" name="servicio" value="Constitución de sociedades"><span>Constitución de sociedades</span></label><label><input type="checkbox" name="servicio" value="Altas, bajas y modificaciones"><span>Altas, bajas y modificaciones</span></label><label><input type="checkbox" name="servicio" value="Planes de pago"><span>Planes de pago</span></label><label><input type="checkbox" name="servicio" value="Recupero de IVA y percepciones"><span>Recupero de IVA y percepciones</span></label><label><input type="checkbox" name="servicio" value="Otro"><span>Otro</span></label></div></fieldset>
+    <fieldset><legend>¿Quién lo solicita?</legend><div class="chips"><label><input type="radio" name="quien" value="Empresa"><span>Empresa</span></label><label><input type="radio" name="quien" value="Autónomo"><span>Autónomo</span></label><label><input type="radio" name="quien" value="Monotributista"><span>Monotributista</span></label><label><input type="radio" name="quien" value="Particular"><span>Particular</span></label></div></fieldset>
+    <label><span class="rot">Detalle <small>Opcional</small></span><textarea name="detalle" maxlength="600" placeholder="Por ejemplo: cantidad de empleados o fecha en que lo necesita"></textarea></label>
+  </div>
+  <div class="pie"><p aria-live="polite">Se abre WhatsApp con el mensaje listo. Usted lo revisa antes de enviarlo.</p><a class="boton" target="_blank" rel="noopener" href="https://wa.me/5492615867878?text="><span>Continuar en WhatsApp</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
+</form></dialog>
 <script>
 {
   const $=q=>document.querySelector(q),$$=q=>document.querySelectorAll(q),ancho=matchMedia('(min-width:901px)');
@@ -252,6 +297,17 @@ details[open] .panel ul,details[open] .panel h3{animation:entra .450s var(--ease
   $$('.lista details').forEach(d=>d.querySelector('summary').addEventListener('click',e=>{if(ancho.matches&&d.open)e.preventDefault()}));
   const ajusta=()=>{if(ancho.matches&&!$('.lista details[open]'))$('#s0').open=true;if(!ancho.matches)$('#s0').open=false};ajusta();ancho.addEventListener('change',ajusta);
   $$('h1 a').forEach(a=>a.addEventListener('click',()=>$('#'+a.dataset.s).open=true));
+  const d=$('.ppto'),f=d.querySelector('form'),env=d.querySelector('.pie a'),nota=d.querySelector('.pie p'),base=nota.textContent;
+  const rot=env.querySelector('span');
+  const arma=()=>{const v=new FormData(f),l=v.getAll('servicio'),q=v.get('quien'),t=v.get('detalle').trim(),m=v.has('mensual'),
+    lista=l.length?(m?'\n\nTambién necesito presupuesto por:\n':'\n\nServicios:\n')+l.map(x=>'- '+x).join('\n'):'';
+    env.href='https://wa.me/5492615867878?text='+encodeURIComponent((m?'Hola, quisiera solicitar una reunión para consultar por el honorario mensual (responsable inscripto: IVA, Ingresos Brutos, Ganancias y planificación fiscal).':'Hola, quisiera solicitar un presupuesto.')+lista+(q?'\n\nSolicita: '+q:'')+(t?'\n\nDetalle: '+t:''));
+    rot.textContent=m?'Solicitar una reunión':'Continuar en WhatsApp';
+    if(m||l.length){nota.textContent=m?'El honorario mensual se define en una reunión. La coordinamos por WhatsApp.':base;nota.classList.remove('falta')}else if(!nota.classList.contains('falta'))nota.textContent=base;return m||l.length};
+  f.addEventListener('input',arma);f.addEventListener('submit',e=>e.preventDefault());
+  env.addEventListener('click',e=>{if(!arma()){e.preventDefault();nota.textContent='Elija al menos un servicio para continuar.';nota.classList.add('falta');d.querySelector('.cuerpo').scrollTo({top:0,behavior:'smooth'})}});
+  $$('[data-ppto]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();d.showModal()}));
+  d.querySelector('.x').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});
   if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
     document.documentElement.classList.add('mov');
     const ej=$('.ejercicio'),o=new IntersectionObserver(es=>{if(es[0].isIntersecting){ej.classList.add('ve');o.disconnect()}},{rootMargin:'0px 0px -35% 0px'});o.observe(ej);
