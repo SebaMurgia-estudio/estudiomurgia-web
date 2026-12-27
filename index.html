@@ -53,7 +53,7 @@ h1 a{display:block;width:fit-content;overflow:clip;overflow-clip-margin:.120em;f
 h1 a span{display:inline-block;transition:color .25s,transform .5s var(--ease)}
 h1:has(a:hover) a:not(:hover) span{color:#8fa9cb}
 h1 a:hover span{transform:translateX(.120em)}
-.inicio p{margin:1.700rem 0 2rem;font-size:1.080rem;color:#c9d9ec;max-width:33em}
+.inicio p{margin:1.900rem 0 0;font-size:1.080rem;color:#c9d9ec;max-width:33em}
 
 .datos{position:relative;z-index:1;padding-block:0;margin-top:-5.200rem}
 .datos dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#fff;border-radius:var(--r);box-shadow:0 24px 70px #0f224026}
@@ -217,7 +217,6 @@ html:has(dialog[open]){overflow:hidden}
   <img class="torre" src="portada-ancha.jpg" width="1920" height="992" alt="" fetchpriority="high">
   <h1><small>Estudio de ciencias económicas</small> <small class="as">Asesoramiento</small> <a href="#servicios" data-s="s0" style="--i:0"><span>impositivo</span></a> <a href="#servicios" data-s="s2" style="--i:1"><span>contable</span></a> <a href="#servicios" data-s="s3" style="--i:2"><span>laboral</span></a> <a href="#servicios" data-s="s4" style="--i:3"><span>societario</span></a></h1>
   <p>Atendemos a empresas, autónomos y monotributistas de todo el país, en forma presencial y remota.</p>
-  <div><div class="acciones"><a class="boton" data-ppto href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20un%20presupuesto.">Solicitar presupuesto<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a class="otro" data-reunion href="https://wa.me/5492615867878?text=Hola%2C%20quisiera%20solicitar%20una%20reuni%C3%B3n.">Solicitar una reunión</a></div></div>
 </section>
 <section class="datos" aria-label="Trayectoria">
   <dl>
@@ -309,7 +308,7 @@ html:has(dialog[open]){overflow:hidden}
   const barra=$('.barra'),alto=()=>barra.classList.toggle('baja',scrollY>40);alto();addEventListener('scroll',alto,{passive:true});
   const wa=$('.wa'),vis=new Set;
   const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));wa.classList.toggle('ver',!vis.size)});
-  $$('.inicio .boton,.contacto').forEach(e=>io.observe(e));
+  $$('.inicio,.contacto').forEach(e=>io.observe(e));
   $$('.lista details').forEach(d=>d.querySelector('summary').addEventListener('click',e=>{if(ancho.matches&&d.open)e.preventDefault()}));
   const ajusta=()=>{if(ancho.matches&&!$('.lista details[open]'))$('#s0').open=true;if(!ancho.matches)$('#s0').open=false};ajusta();ancho.addEventListener('change',ajusta);
   $$('h1 a').forEach(a=>a.addEventListener('click',()=>$('#'+a.dataset.s).open=true));
